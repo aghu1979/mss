@@ -1,40 +1,112 @@
 proxies:
 - name: SubFree-US-01
-  type: vless
-  server: 199.232.78.159
+  type: trojan
+  server: 167.82.64.120
   port: 443
-  uuid: a8a35938-7ed6-4237-9e91-9ad4af0c8257
+  password: MiTiVPN
+  sni: firefox.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts: {}
+- name: SubFree-US-02
+  type: trojan
+  server: 167.82.64.46
+  port: 443
+  password: mitivpn
   tls: true
   sni: firefox.com
   network: ws
   ws-opts:
-    path: /
+    path: /---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP
     headers:
-      Host: frenchji.global.ssl.fastly.net.
-- name: SubFree-US-02
-  type: vless
-  server: 199.232.78.160
-  port: 443
-  uuid: 58d2fb1c-7ae2-42c8-8c0d-a393603ebc9f
-  tls: true
-  sni: community.fastly.steamstatic.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
+      Host: mitivpn-mitivpn.ac.ir
 - name: SubFree-US-03
-  type: vless
-  server: 151.101.69.223
+  type: trojan
+  server: 167.82.76.7
   port: 443
-  uuid: 5f65c1ae-9e7a-48ea-8ecf-6822365cd177
+  password: MITIVPN
   tls: true
-  sni: sp…</div>
+  sni: ssl.fastly.com
+  network: ws
+  ws-opts:
+    path: /---@TARKSHODEH---@TARKSHODEH/---@TARKSHODEH---@TARKSHODEH/---@TARKSHODEH---@TARKSHODEH/D-e2@TARKSHODEH---@TARKSHODEH/---@TARKSHODEH---@TARKSHODEH/---@TARKSHODEH---@TARKSHODEH
+    headers:
+      Host: mitivpn---ss--s---mitivpn-33s.global.ssl.fastly.net
+- name: SubFree-US-04
+  type: trojan
+  server: 199.232.78.101
+  port: 443
+  password: MiTIVPN
+  tls: true
+  sni: ssl.fastly.com
+  network: ws
+  ws-opts:
+    path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
+    headers:
+      Host: mitivpn---ss--s---mitivpn-11e.global.ssl.fastly.net
+- name: SubFree-US-05
+  type: trojan
+  server: 146.75.59.186
+  port: 443
+  password: Z-jckziI1rW4yrUMorrv0Q
+  tls: true
+  sni: cdn.akamai.steamstatic.com
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: apiv2.global.ssl.fastly.net
-- name: SubFree-US-04
+      Host: looasaaaboijji.global.ssl.fastly.net.
+- name: SubFree-US-06
+  type: vless
+  server: 199.232.245.94
+  port: 443
+  uuid: 1cbf2f56-926e-4a69-a325-d2794a22d411
+  tls: true
+  sni: global.fastly.com
+- name: SubFree-US-07
+  type: vless
+  server: 199.232.78.150
+  port: 443
+  uuid: 1cbf2f56-926e-4a69-a325-d2794a22d411
+  tls: true
+  sni: global.fastly.com
+- name: SubFree-US-08
+  type: vless
+  server: 199.232.249.131
+  port: 443
+  uuid: 33751cb1-43ea-458c-8dc5-0b8993746bce
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
+- name: SubFree-US-09
+  type: vless
+  server: 199.232.249.131
+  port: 443
+  uuid: 33751cb1-43ea-458c-8dc5-0b8993746bce
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /?Telegram—mtmvpn—mtmvpn—mtmvpn—mtmvpn
+    headers:
+      Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
+- name: SubFree-US-10
+  type: vless
+  server: 199.232.239.239
+  port: 443
+  uuid: 434f0115-bf40-44ac-cf80-5c14f4b6f6b3
+  tls: true
+  sni: www.firefox.com
+  network: ws
+  ws-opts:
+    path: /?ed=2056/?TELEGRAM--KANAL--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray
+    headers:
+      Host: mpkoe7ypcibr80p102020.global.ssl.fastly.net
+- name: SubFree-US-11
   type: vless
   server: 199.232.78.159
   port: 443
@@ -46,35 +118,31 @@ proxies:
     path: /TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER?ed=2053
     headers:
       Host: fancii.global.ssl.fastly.net
-- name: SubFree-US-05
+- name: SubFree-US-12
   type: vless
-  server: 199.232.78.128
+  server: 199.232.237.79
   port: 443
-  uuid: 60c60f87-cfbf-4930-9f5c-a4a3a3736f5c
+  uuid: 60a2998c-cd85-562e-a3fd-396e4925dd3a
   tls: true
-  sni: www.speedtest.net
+  sni: turboo-server.com
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: bhdldnhwdbrjdaj.global.ssl.fastly.net
-- name: SubFree-US-06
+      Host: turboo-server.com
+- name: SubFree-DE-01
+  type: vless
+  server: 154.197.75.40
+  port: 8880
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  network: ws
+  ws-opts:
+    headers:
+      Host: vms.lifetime37.workers.dev
+- name: SubFree-US-13
   type: vless
   server: 199.232.78.159
   port: 443
-  uuid: 628b3a0b-5f54-4b42-9f36-ff5d9202fdc7
-  tls: true
-  sni: community.fastly.steamstatic.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
-    headers:
-      Host: looabgermanyoijji.global.ssl.fastly.net
-- name: SubFree-US-07
-  type: vless
-  server: 146.75.59.186
-  port: 443
   uuid: 64ce5faf-427b-4dd1-926c-6b7ced6b8c38
   tls: true
   sni: cdn.akamai.steamstatic.com
@@ -82,65 +150,10 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: SubFree-US-08
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: 64ce5faf-427b-4dd1-926c-6b7ced6b8c38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: SubFree-US-09
-  type: vless
-  server: 199.232.78.160
-  port: 443
-  uuid: 64ce5faf-427b-4dd1-926c-6b7ced6b8c38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: SubFree-US-10
-  type: vless
-  server: 199.232.78.160
-  port: 443
-  uuid: 64ce5faf-427b-4dd1-926c-6b7ced6b8c38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: SubFree-US-11
-  type: vless
-  server: 216.24.57.1
-  port: 2083
-  uuid: 6595cf69-9d5d-4ce9-a279-dea7ac04da05
-  tls: true
-  sni: cbnyy.neninet.ir
-- name: SubFree-US-12
-  type: vless
-  server: 216.24.57.1
-  port: 2083
-  uuid: 6595cf69-9d5d-4ce9-a279-dea7ac04da05
-  tls: true
-  sni: cdnjshehejeek.fanzeka.ir
-- name: SubFree-US-13
-  type: vless
-  server: 216.24.57.1
-  port: 2083
-  uuid: 6595cf69-9d5d-4ce9-a279-dea7ac04da05
-  tls: true
-  sni: n56.hunnarmarma.ir
+      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
 - name: SubFree-US-14
   type: vless
-  server: 146.75.57.238
+  server: 199.232.78.159
   port: 443
   uuid: 69eb5502-0090-47be-a602-2c61c2074d93
   tls: true
@@ -148,300 +161,33 @@ proxies:
   network: ws
   ws-opts:
     headers:
-      Host: usaaaaboijji.global.ssl.fastly.net
+      Host: looabgermanyoijji.global.ssl.fastly.net
 - name: SubFree-US-15
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: 72881b3f-76f7-4cae-912d-e95e602a5ca4
-  tls: true
-  sni: community.fastly.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: SubFree-US-16
-  type: vless
-  server: 199.232.8.223
-  port: 443
-  uuid: 771e1d71-bd9f-45fb-af00-b72423f9cd51
-  tls: true
-  sni: global.fastly.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sevenfeshab.global.ssl.fastly.net.
-- name: SubFree-US-17
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: 780aa2f6-1a02-4fa2-bcd0-fa7d469bdff7
-  tls: true
-  sni: firefox.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: SubFree-US-18
-  type: vless
-  server: 199.232.237.79
-  port: 443
-  uuid: 785f86f0-0de3-44cb-abc9-0450947214fe
-  tls: true
-  sni: play.google.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: Spectrally-timablesn-ibis-kepler.global.ssl.fastly.net
-- name: SubFree-US-19
-  type: vless
-  server: 146.75.57.120
-  port: 443
-  uuid: 79105268-2a3f-4b02-a299-839c8919b365
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-- name: SubFree-US-20
-  type: vless
-  server: 167.82.64.46
-  port: 443
-  uuid: 7e8c5916-2070-4013-864d-be767d4e2fd7
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-- name: SubFree-US-21
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: 84c5d62d-cbae-4c05-a98d-ac280f54c3ad
-  tls: true
-  sni: firefox.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: frenchji.global.ssl.fastly.net.
-- name: SubFree-US-22
-  type: vless
-  server: 199.232.78.143
-  port: 443
-  uuid: 854860c4-b5e8-453c-a047-90d451fe9c58
-  tls: true
-  sni: default.ssl.fastly.net
-- name: SubFree-US-23
   type: vless
   server: 199.232.239.239
   port: 443
   uuid: 88c56216-3061-4f77-dc86-6ca903299b64
   tls: true
   sni: community.fastly.steamstatic.com
-- name: SubFree-US-24
+- name: SubFree-US-16
   type: vless
   server: 199.232.78.160
   port: 443
   uuid: 891b8403-db54-43a5-83de-f10610cd60f2
   tls: true
   sni: Firefox.com
-- name: SubFree-US-25
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: looabomrhesamijji.global.ssl.fastly.net.
-- name: SubFree-US-26
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ukoijji.global.ssl.fastly.net
-- name: SubFree-US-27
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /?Telegram—@pirozi_ArGaP—@pirozi_ArGaP—@pirozi_ArGaP—@pirozi_ArGaP
-    headers:
-      Host: ukoijji.global.ssl.fastly.net
-- name: SubFree-US-28
-  type: vless
-  server: 199.232.78.120
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: finalnsdger.global.ssl.fastly.net.
-- name: SubFree-US-29
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: finalnsdger.global.ssl.fastly.net.
-- name: SubFree-US-30
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: netherboijji.global.ssl.fastly.net.
-- name: SubFree-US-31
-  type: vless
-  server: 199.232.237.245
-  port: 443
-  uuid: 8e9cbf76-b74a-46b3-8270-9453e281e613
-  tls: true
-  sni: global.fastly.com
-- name: SubFree-US-32
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: 921b248d-f094-4a59-a794-cdbab080c26a
-  tls: true
-  sni: community.fastly.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: canoijji.global.ssl.fastly.net.
-- name: SubFree-US-33
-  type: vless
-  server: 199.232.20.113
-  port: 443
-  uuid: 93761b91-be43-4f3f-af40-65ea34d3eae2
-  tls: true
-  sni: community.fastly.steamstatic.com
-- name: SubFree-US-34
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: 97e0ea78-67ae-4984-8a14-a7d1a51e58de
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: SubFree-US-35
-  type: vless
-  server: 199.232.78.160
-  port: 443
-  uuid: 97e0ea78-67ae-4984-8a14-a7d1a51e58de
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: SubFree-US-36
+- name: SubFree-US-17
   type: vless
   server: 170.114.45.6
-  port: 80
-  uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
   ws-opts:
-    path: /
     headers:
-      Host: matrix.learnpodedu.com
-- name: SubFree-US-37
-  type: vless
-  server: 167.82.76.31
-  port: 443
-  uuid: 9e670bc1-6082-4bbe-9f67-18ea5bfda44c
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-- name: SubFree-US-38
+      Host: free.nadun.store
+- name: SubFree-US-18
   type: vless
   server: 199.232.78.159
-  port: 443
-  uuid: 9f714831-a392-429d-b09f-15f0e4653049
-  tls: true
-  sni: ssl.fastly.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lsjaoijji.global.ssl.fastly.neT
-- name: SubFree-US-39
-  type: vless
-  server: 154.197.64.252
-  port: 443
-  uuid: a299e0aa-1613-476b-b488-8ee8337d9ae1
-  tls: true
-  sni: worker3.voxili9688.workers.dev
-  network: ws
-  ws-opts:
-    path: /HGCmKaXbRNqpZqMv
-    headers:
-      Host: worker3.voxili9688.workers.dev
-- name: SubFree-US-40
-  type: vless
-  server: 199.232.78.159
-  port: 80
-  uuid: a3558ef4-b843-4b05-8456-495815234c95
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 7wwwspeedtestnet.global.ssl.fastly.net
-- name: SubFree-US-41
-  type: vless
-  server: 199.232.78.159
-  port: 80
-  uuid: a3558ef4-b843-4b05-8456-495815234c95
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: FastSvn.global.ssl.fastly.net
-- name: SubFree-US-42
-  type: vless
-  server: 199.232.78.159
-  port: 80
-  uuid: a3558ef4-b843-4b05-8456-495815234c95
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: yaSharClass.global.ssl.fastly.net
-- name: SubFree-RU-01
-  type: vless
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  sni: 144.hexdey.com
-- name: SubFree-US-43
-  type: vless
-  server: 146.75.59.186
   port: 443
   uuid: a8a35938-7ed6-4237-9e91-9ad4af0c8257
   tls: true
@@ -450,32 +196,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: netheri.global.ssl.fastly.net.
-- name: SubFree-US-44
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: a953509f-af22-42d5-a34c-aa29405369b0
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: finalnsdger.global.ssl.fastly.net.
-- name: SubFree-US-45
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: ab788ec0-aabd-45e7-a7f1-1a22330908a9
-  tls: true
-  sni: contriol.fastly.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: swedwneeji.global.ssl.fastly.net.
-- name: SubFree-US-46
+      Host: frenchji.global.ssl.fastly.net.
+- name: SubFree-US-19
   type: vless
   server: 199.232.239.239
   port: 443
@@ -487,141 +209,322 @@ proxies:
     path: /?ed=2056?/TELEGRAM--BYA--CHANEL---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud
     headers:
       Host: mr_anonoijji.global.ssl.fastly.net
-- name: SubFree-US-47
+- name: SubFree-US-20
   type: vless
-  server: 146.75.59.186
+  server: 199.232.78.159
   port: 443
   uuid: afed9510-8648-49c6-9fbd-c2d4d8bdd417
   tls: true
-  sni: community.fastly.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
   network: ws
   ws-opts:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
+- name: SubFree-US-21
+  type: vless
+  server: 199.232.78.159
+  port: 443
+  uuid: afed9510-8648-49c6-9fbd-c2d4d8bdd417
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    headers:
+      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
+- name: SubFree-US-22
+  type: vless
+  server: 146.75.57.238
+  port: 443
+  uuid: b59d913d-e686-4e89-b37b-00b56de6f7ba
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+- name: SubFree-US-23
+  type: vless
+  server: 167.82.64.47
+  port: 443
+  uuid: bad0b0df-f838-48a7-a86b-7d5f8b075952
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+- name: SubFree-US-24
+  type: vless
+  server: 199.232.78.159
+  port: 443
+  uuid: bd6f4e13-80fd-4dd6-8de8-21f23f8c4cdf
+  tls: true
+  sni: default.ssl.fastly.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: pan1.global.ssl.fastly.net
+- name: SubFree-US-25
+  type: vless
+  server: 199.232.78.160
+  port: 443
+  uuid: bf9688e7-cdde-4a18-810e-1ec506326fb7
+  tls: true
+  sni: Google.com
+- name: SubFree-US-26
+  type: vless
+  server: 146.75.59.186
+  port: 443
+  uuid: cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: SubFree-US-48
+- name: SubFree-US-27
+  type: vless
+  server: 167.82.64.7
+  port: 443
+  uuid: XpnTeam-133
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+- name: SubFree-US-28
+  type: vless
+  server: 167.82.64.7
+  port: 443
+  uuid: XpnTeam-5
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+- name: SubFree-US-29
+  type: vless
+  server: 167.82.79.164
+  port: 443
+  uuid: 3ca21a1e-5ec3-4724-9890-8c28e22bdbb2
+  tls: true
+  sni: google.com
+- name: SubFree-US-30
   type: vless
   server: 146.75.59.186
   port: 443
-  uuid: afed9510-8648-49c6-9fbd-c2d4d8bdd417
+  uuid: 64ce5faf-427b-4dd1-926c-6b7ced6b8c38
   tls: true
-  sni: community.fastly.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
   network: ws
   ws-opts:
+    path: /
+    headers:
+      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
+- name: SubFree-US-31
+  type: vless
+  server: 199.232.78.159
+  port: 443
+  uuid: 64ce5faf-427b-4dd1-926c-6b7ced6b8c38
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    headers:
+      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
+- name: SubFree-US-32
+  type: vless
+  server: 199.232.78.160
+  port: 443
+  uuid: 64ce5faf-427b-4dd1-926c-6b7ced6b8c38
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: SubFree-US-49
+- name: SubFree-US-33
   type: vless
   server: 199.232.78.159
   port: 443
-  uuid: afed9510-8648-49c6-9fbd-c2d4d8bdd417
-  tls: true
-  sni: cdn.akamai.steamstatic.com
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: SubFree-US-50
-  type: vless
-  server: 199.232.78.159
-  port: 443
-  uuid: afed9510-8648-49c6-9fbd-c2d4d8bdd417
+  uuid: 8fdeb819-df0c-456d-9a1d-e3a9950ece4d
   tls: true
   sni: cdn.akamai.steamstatic.com
   network: ws
   ws-opts:
     headers:
-      Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: SubFree-IN-01
+      Host: copy_az_channel_NUFiLTER_ssss.global.ssl.fastly.net.
+- name: SubFree-DE-02
+  type: vless
+  server: 185.16.110.62
+  port: 2052
+  uuid: 85432578-96fd-4613-a255-e235a81cc94b
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cd90.u8o.lol
+- name: SubFree-US-34
+  type: trojan
+  server: 167.82.76.27
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: ssl.fastly.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+    headers:
+      Host: mitivpn---ss--s---mitivpn-3.global.ssl.fastly.net
+- name: SubFree-US-35
+  type: vless
+  server: 167.82.64.7
+  port: 443
+  uuid: XpnTeam-3
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+- name: SubFree-US-36
+  type: vless
+  server: 151.101.64.155
+  port: 80
+  uuid: 9c488e6e-932c-44cb-b488-0b27f591b034
+- name: SubFree-US-37
+  type: trojan
+  server: 216.106.186.66
+  port: 443
+  password: 242a3d8eee5e4ed1a6bfa4141d549a25
+  tls: true
+  sni: www.findlocaljobnetworkandbuildcommunityconnections.com
+- name: SubFree-US-38
   type: trojan
   server: 146.75.59.186
   port: 443
-  password: Z-jckziI1rW4yrUMorrv0Q
+  password: lDU6Jpl4nSXA-x4sWmb1LQ
   tls: true
   sni: cdn.akamai.steamstatic.com
   network: ws
   ws-opts:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
-      Host: looasaaaboijji.global.ssl.fastly.net.
-- name: SubFree-DE-01
+      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
+- name: SubFree-US-39
   type: trojan
-  server: 167.82.76.7
+  server: 140.248.185.253
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: ssl.fastly.com
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/s-w@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+    headers:
+      Host: 4-mitivpn--mitivpn------mitivpn.global.ssl.fastly.net
+- name: SubFree-US-40
+  type: trojan
+  server: 146.75.57.160
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /—@MiTiVPN—@MiTiVPN
+    headers:
+      Host: Abu.ac.ir
+- name: SubFree-US-41
+  type: trojan
+  server: 151.101.36.244
+  port: 443
+  password: mitivpn
+  tls: true
+  sni: ns2.firefox.com
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+    headers:
+      Host: mitivpn-mitivpn.ac.ir
+- name: SubFree-US-42
+  type: trojan
+  server: 151.101.36.7
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN
+    headers:
+      Host: Abu.ac.ir
+- name: SubFree-US-43
+  type: trojan
+  server: 167.82.64.120
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: firefox.com
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: mitivpn--mitivpn.ac.ir
+- name: SubFree-US-44
+  type: trojan
+  server: 167.82.64.120
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: firefox.com
+  network: ws
+  ws-opts:
+    headers:
+      Host: mitivpn--mitivpn.ac.ir
+- name: SubFree-US-45
+  type: trojan
+  server: 167.82.64.46
+  port: 443
+  password: mitivpn
+  tls: true
+  sni: firefox.com
+  network: ws
+  ws-opts:
+    headers:
+      Host: mitivpn-mitivpn.ac.ir
+- name: SubFree-US-46
+  type: trojan
+  server: 167.82.64.7
+  port: 443
+  password: mitivpn
+- name: SubFree-US-47
+  type: trojan
+  server: 167.82.64.7
+  port: 443
+  password: mitivpn
+- name: SubFree-US-48
+  type: trojan
+  server: 167.82.64.7
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN
+    headers:
+      Host: MiTiVPN-1-mitivpn.ac.ir
+- name: SubFree-US-49
+  type: trojan
+  server: 167.82.64.7
+  port: 443
+  password: mitivpn
+  tls: true
+  sni: steamstatic.com
+  network: ws
+  ws-opts:
+    headers:
+      Host: mitivpn.talk
+- name: SubFree-US-50
+  type: trojan
+  server: 167.82.76.27
   port: 443
   password: mitivpn
   tls: true
   sni: ssl.fastly.com
   network: ws
   ws-opts:
-    path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
     headers:
-      Host: mitivpn---ss--s---mitivpn-33e.global.ssl.fastly.net
-- name: SubFree-DE-02
-  type: trojan
-  server: 199.232.78.160
-  port: 443
-  password: mitivpn
-  tls: true
-  sni: ssl.fastly.com
-  network: ws
-  ws-opts:
-    path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
-    headers:
-      Host: mitivpn---ss--s---mitivpn-44e.global.ssl.fastly.net
+      Host: mitivpn---ss--s---mitivpn-3.global.ssl.fastly.net
 - name: SubFree-DE-03
-  type: trojan
-  server: 199.232.78.160
-  port: 443
-  password: mitivpn
-  tls: true
-  sni: ssl.fastly.com
-  network: ws
-  ws-opts:
-    path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
-    headers:
-      Host: mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net
-- name: SubFree-IN-02
-  type: vless
-  server: 92.223.84.84
-  port: 443
-  uuid: 41bcd5ea-f90c-4227-ab6f-23de50b0a226
-  tls: true
-  sni: gcore.com
-- name: SubFree-RU-02
-  type: vless
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  sni: 144.hexdey.com
-- name: SubFree-RU-03
-  type: vless
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  sni: 144.hexdey.com
-- name: SubFree-DE-04
-  type: vless
-  server: 154.197.75.40
-  port: 8880
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  network: ws
-  ws-opts:
-    headers:
-      Host: vms.lifetime37.workers.dev
-- name: SubFree-GB-01
-  type: vless
-  server: 164.38.155.135
-  port: 443
-  uuid: AlfredConfig
-  tls: true
-  sni: alfi.yas-nowin.ir
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: alfi.yas-nowin.ir
-- name: SubFree-DE-05
   type: vless
   server: 155.212.240.147
   port: 2087
@@ -633,7 +536,7 @@ proxies:
     path: /@probabblynot
     headers:
       Host: probabblynot.fazelextremeisreal.com
-- name: SubFree-RU-04
+- name: SubFree-RU-01
   type: vless
   server: 45.67.215.159
   port: 2087
@@ -645,7 +548,7 @@ proxies:
     path: /@probabblynot
     headers:
       Host: probabblynot.fazelextremeisreal.com
-- name: SubFree-DE-06
+- name: SubFree-DE-04
   type: trojan
   server: 199.232.78.101
   port: 443
@@ -657,14 +560,19 @@ proxies:
     path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
     headers:
       Host: mitivpn---ss--s---mitivpn-11e.global.ssl.fastly.net
-- name: SubFree-IN-03
-  type: vless
-  server: 216.24.57.1
-  port: 2083
-  uuid: 189979b6-32b9-491a-8e5d-901d5d6650ed
+- name: SubFree-DE-05
+  type: trojan
+  server: 199.232.78.160
+  port: 443
+  password: mitivpn
   tls: true
-  sni: n56.hunnarmarma.ir
-- name: SubFree-IN-04
+  sni: ssl.fastly.com
+  network: ws
+  ws-opts:
+    path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
+    headers:
+      Host: mitivpn---ss--s---mitivpn-44e.global.ssl.fastly.net
+- name: SubFree-IN-01
   type: vless
   server: 170.114.45.6
   port: 8080
@@ -674,56 +582,13 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: SubFree-DE-07
+- name: SubFree-DE-06
   type: vless
-  server: 185.16.110.62
-  port: 2052
-  uuid: 85432578-96fd-4613-a255-e235a81cc94b
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cd90.u8o.lol
-- name: SubFree-DE-08
-  type: vless
-  server: 185.16.110.62
-  port: 2052
-  uuid: 85432578-96fd-4613-a255-e235a81cc94b
-  network: ws
-  ws-opts:
-    path: /?ed=2052
-    headers:
-      Host: cd90.u8o.lol
-- name: SubFree-GB-02
-  type: vless
-  server: 45.85.118.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  tls: true
-  sni: speed.dulacloud.store
-  network: ws
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
-- name: SubFree-GB-03
-  type: vless
-  server: 185.193.28.212
+  server: 167.82.64.7
   port: 443
-  uuid: 17540a16-a0dd-5694-7e1e-14e281ccc032
+  uuid: XpnTeam-6
   tls: true
-  sni: crm.lotussec.com
-  network: ws
-  ws-opts:
-    path: /@JavidnamanIran/Javid-SHAH-KingRezaPahlavi/
-    headers:
-      Host: crm.lotussec.com
-- name: SubFree-IN-05
-  type: vless
-  server: 87.120.252.67
-  port: 443
-  uuid: a5446e31-6370-42cc-b6d4-44698f57acf5
-  sni: game.worldoftanks.com
+  sni: cdn.akamai.steamstatic.com
 - name: SubFree-HK-01
   type: trojan
   server: 27.50.48.49
@@ -736,7 +601,86 @@ proxies:
     path: /index.html/ed=mitivpn
     headers:
       Host: gamingdll.ir
-- name: SubFree-GB-04
+- name: SubFree-GB-01
+  type: vless
+  server: 185.193.28.212
+  port: 443
+  uuid: 17540a16-a0dd-5694-7e1e-14e281ccc032
+  tls: true
+  sni: crm.lotussec.com
+  network: ws
+  ws-opts:
+    path: /@JavidnamanIran/Javid-SHAH-KingRezaPahlavi/
+    headers:
+      Host: crm.lotussec.com
+- name: SubFree-GB-02
+  type: vless
+  server: 164.38.155.135
+  port: 443
+  uuid: AlfredConfig
+  tls: true
+  sni: alfi.yas-nowin.ir
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: alfi.yas-nowin.ir
+- name: SubFree-IN-02
+  type: trojan
+  server: 146.75.59.186
+  port: 443
+  password: Z-jckziI1rW4yrUMorrv0Q
+  tls: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    headers:
+      Host: looasaaaboijji.global.ssl.fastly.net.
+- name: SubFree-DE-07
+  type: trojan
+  server: 167.82.76.7
+  port: 443
+  password: mitivpn
+  tls: true
+  sni: ssl.fastly.com
+  network: ws
+  ws-opts:
+    path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
+    headers:
+      Host: mitivpn---ss--s---mitivpn-33e.global.ssl.fastly.net
+- name: SubFree-IN-03
+  type: vless
+  server: 216.24.57.1
+  port: 2083
+  uuid: 189979b6-32b9-491a-8e5d-901d5d6650ed
+  tls: true
+  sni: n56.hunnarmarma.ir
+- name: SubFree-DE-08
+  type: trojan
+  server: 199.232.78.160
+  port: 443
+  password: mitivpn
+  tls: true
+  sni: ssl.fastly.com
+  network: ws
+  ws-opts:
+    path: /---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh
+    headers:
+      Host: mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net
+- name: SubFree-IN-04
+  type: vless
+  server: 199.232.78.159
+  port: 443
+  uuid: 921b248d-f094-4a59-a794-cdbab080c26a
+  tls: true
+  sni: community.fastly.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: canoijji.global.ssl.fastly.net.
+- name: SubFree-GB-03
   type: trojan
   server: 89.116.46.68
   port: 443
@@ -748,36 +692,61 @@ proxies:
     path: /my-wbv
     headers:
       Host: zaintest.vuclip.com.cyylr.eu.cc
+- name: SubFree-IN-05
+  type: vless
+  server: 15.204.97.195
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-RU-02
+  type: vless
+  server: 178.248.236.229
+  port: 443
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  sni: 144.hexdey.com
+- name: SubFree-RU-03
+  type: vless
+  server: 178.248.236.229
+  port: 443
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  sni: 144.hexdey.com
+- name: SubFree-RU-04
+  type: vless
+  server: 178.248.236.229
+  port: 443
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  sni: 144.hexdey.com
 - name: SubFree-IN-06
+  type: vless
+  server: 148.135.86.162
+  port: 10000
+  uuid: 327b1113-049e-4256-8d72-8815643dbb65
+  sni: addons.mozilla.org
+- name: SubFree-IN-07
+  type: trojan
+  server: 170.101.101.131
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  tls: true
+  sni: blog.explorecreativejobsandenhanceyourcareerportfolio.com
+- name: SubFree-DE-09
   type: trojan
   server: 216.152.147.79
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: blog.connectingpeoplewithgreatjobs.com
-- name: SubFree-IN-07
+- name: SubFree-DE-10
   type: vless
-  server: 47.253.226.114
+  server: 169.40.42.74
   port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
-  sni: www.cloudflare.com
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
 - name: SubFree-IN-08
   type: vless
   server: 47.253.226.114
   port: 443
   uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
   sni: www.cloudflare.com
-- name: SubFree-DE-09
-  type: vless
-  server: 169.40.42.163
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-10
-  type: vless
-  server: 169.40.42.163
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
 - name: SubFree-DE-11
   type: vless
   server: 169.40.42.163
@@ -786,47 +755,23 @@ proxies:
   sni: yahoo.com
 - name: SubFree-DE-12
   type: vless
-  server: 169.40.42.231
+  server: 169.40.42.163
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
 - name: SubFree-DE-13
   type: vless
-  server: 169.40.42.231
+  server: 169.40.42.163
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
 - name: SubFree-DE-14
   type: vless
-  server: 169.40.42.35
+  server: 169.40.42.163
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
 - name: SubFree-DE-15
-  type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-16
-  type: vless
-  server: 169.40.42.163
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-17
-  type: vless
-  server: 169.40.42.163
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-18
-  type: vless
-  server: 169.40.42.168
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-19
   type: vless
   server: 169.40.42.35
   port: 443
@@ -844,76 +789,21 @@ proxies:
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
-- name: SubFree-DE-20
-  type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-21
-  type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-22
+- name: SubFree-DE-16
   type: vless
   server: 169.40.42.90
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-23
-  type: vless
-  server: 169.40.42.90
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-24
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  tls: true
-  sni: www.cloudflare.com
-- name: SubFree-DE-25
-  type: vless
-  server: 169.40.42.163
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-26
-  type: vless
-  server: 169.40.42.168
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-27
-  type: vless
-  server: 169.40.42.229
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-28
-  type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-29
-  type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-30
-  type: vless
-  server: 169.40.42.89
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
 - name: SubFree-IN-11
   type: vless
-  server: 169.40.42.74
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  sni: www.cloudflare.com
+- name: SubFree-DE-17
+  type: vless
+  server: 169.40.42.35
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
@@ -923,65 +813,86 @@ proxies:
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
+- name: SubFree-IN-13
+  type: vless
+  server: 169.40.42.74
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-DE-18
+  type: vless
+  server: 169.40.42.229
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-IN-14
+  type: vless
+  server: 209.200.246.148
+  port: 443
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  sni: www.cloudflare.com
+- name: SubFree-DE-19
+  type: vless
+  server: 169.40.42.35
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-DE-20
+  type: vless
+  server: 169.40.42.89
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-DE-21
+  type: vless
+  server: 169.40.42.231
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-DE-22
+  type: vless
+  server: 169.40.42.89
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-DE-23
+  type: vless
+  server: 169.40.42.202
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-DE-24
+  type: vless
+  server: 169.40.42.229
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
+- name: SubFree-DE-25
+  type: vless
+  server: 169.40.42.89
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  sni: yahoo.com
 - name: SubFree-RU-05
   type: vless
   server: 5.181.171.2
   port: 443
   uuid: a87bf8a2-17a4-3054-b51e-876b5f1d0f24
   sni: speed.cloudflare.com
-- name: SubFree-DE-31
+- name: SubFree-DE-26
   type: vless
-  server: 169.40.42.74
+  server: 209.200.246.148
   port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-DE-32
-  type: trojan
-  server: 216.152.147.152
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
   tls: true
-  sni: learn.connectingpeoplewithgreatjobs.com
+  sni: www.cloudflare.com
 - name: SubFree-JP-01
   type: vless
-  server: 50.7.159.242
+  server: 31.76.91.98
   port: 443
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
-  tls: true
-  sni: jp.reddotcorp.org
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  sni: fuji.etherhub.cc
 - name: SubFree-JP-02
-  type: vless
-  server: 50.7.159.242
-  port: 443
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
-  tls: true
-  sni: jp.reddotcorp.org
-- name: SubFree-JP-03
-  type: vless
-  server: 50.7.159.242
-  port: 443
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
-  tls: true
-  sni: jp.reddotcorp.org
-- name: SubFree-JP-04
-  type: vless
-  server: 50.7.159.242
-  port: 443
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
-  tls: true
-  sni: jp.reddotcorp.org
-- name: SubFree-JP-05
-  type: vless
-  server: 172.238.18.103
-  port: 443
-  uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-06
   type: vless
   server: 31.76.91.138
   port: 2087
@@ -990,13 +901,44 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: SubFree-JP-07
+- name: SubFree-JP-03
   type: vless
-  server: 158.101.151.157
+  server: 31.76.91.138
+  port: 2087
+  uuid: 309b0ce3-09a8-4883-bfe4-bd56e215be44
+  sni: ads.x5.ru
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: SubFree-JP-04
+  type: vless
+  server: 31.76.91.138
+  port: 2087
+  uuid: 309b0ce3-09a8-4883-bfe4-bd56e215be44
+  sni: ads.x5.ru
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: SubFree-DE-27
+  type: vless
+  server: 31.76.91.98
   port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  sni: www.microsoft.com
-- name: SubFree-JP-09
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  sni: fuji.etherhub.cc
+- name: SubFree-JP-05
+  type: vless
+  server: 31.76.91.98
+  port: 443
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  sni: fuji.etherhub.cc
+- name: SubFree-DE-28
+  type: trojan
+  server: 216.152.147.152
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  tls: true
+  sni: learn.connectingpeoplewithgreatjobs.com
+- name: SubFree-JP-06
   type: vless
   server: 107.191.53.86
   port: 4798
@@ -1020,28 +962,48 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: SubFree-JP-07
+  type: vless
+  server: 154.31.114.162
+  port: 8443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: SubFree-JP-08
+  type: vless
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: SubFree-JP-09
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  sni: www.microsoft.com
 - name: SubFree-JP-10
   type: vless
-  server: 198.13.53.39
-  port: 443
-  uuid: 8f21c635-ef0a-4b05-8356-f44d463b6e34
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  server: 3.114.220.22
+  port: 18007
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
 - name: SubFree-JP-11
   type: vless
-  server: 149.28.29.156
-  port: 443
-  uuid: aa1a9052-720f-4bb0-92be-21b6baf9f386
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  server: 3.114.220.22
+  port: 18007
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
 - name: SubFree-JP-12
   type: vless
   server: 172.237.27.143
@@ -1055,48 +1017,28 @@ proxies:
       Host: itunes.apple.com
 - name: SubFree-JP-13
   type: vless
-  server: 139.162.91.182
-  port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  server: 3.114.220.22
+  port: 19645
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
 - name: SubFree-JP-14
   type: vless
-  server: 139.162.101.74
-  port: 443
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  server: 3.114.220.22
+  port: 19645
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
 - name: SubFree-JP-15
   type: vless
-  server: 139.162.91.224
-  port: 443
-  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  server: 3.114.220.22
+  port: 19645
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
 - name: SubFree-JP-16
   type: vless
-  server: 172.237.14.142
-  port: 443
-  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  server: 46.250.250.149
+  port: 2053
+  uuid: b4caaf57-ad77-4948-a6f5-51b3513799bf
+  sni: www.apple.com
 - name: SubFree-JP-17
   type: vless
   server: 172.237.14.205
@@ -1113,84 +1055,21 @@ proxies:
   server: 172.105.197.24
   port: 443
   uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
   sni: itunes.apple.com
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /wsflow=
     headers:
       Host: itunes.apple.com
 - name: SubFree-JP-19
   type: vless
-  server: 45.32.31.89
-  port: 443
-  uuid: 37c2e62d-4ca3-4cff-88ad-02af03727775
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-20
-  type: vless
-  server: 172.237.14.205
-  port: 443
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-21
-  type: vless
-  server: 198.13.53.39
-  port: 443
-  uuid: 8f21c635-ef0a-4b05-8356-f44d463b6e34
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-22
-  type: vless
-  server: 139.162.91.182
-  port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  sni: itunes.apple.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-23
-  type: vless
-  server: 172.105.197.24
-  port: 443
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  sni: itunes.apple.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-24
-  type: vless
-  server: 154.31.114.162
-  port: 8443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  sni: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: SubFree-JP-25
+  server: 3.114.220.22
+  port: 10583
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
+- name: SubFree-SG-02
   type: vless
   server: 43.170.8.95
   port: 443
@@ -1202,71 +1081,20 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: SubFree-JP-26
-  type: vless
-  server: 3.114.220.22
-  port: 10583
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-JP-27
-  type: vless
-  server: 3.114.220.22
-  port: 18007
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-JP-28
-  type: vless
-  server: 3.114.220.22
-  port: 19645
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-JP-29
-  type: vless
-  server: 3.114.220.22
-  port: 19645
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-JP-30
-  type: vless
-  server: 31.76.91.138
-  port: 2087
-  uuid: 309b0ce3-09a8-4883-bfe4-bd56e215be44
-  sni: ads.x5.ru
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: SubFree-JP-31
-  type: vless
-  server: 31.76.91.138
-  port: 2087
-  uuid: 309b0ce3-09a8-4883-bfe4-bd56e215be44
-  sni: ads.x5.ru
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: SubFree-JP-32
-  type: vless
-  server: 172.104.86.181
-  port: 443
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-33
+- name: SubFree-JP-21
   type: vless
   server: 172.105.203.15
   port: 443
   uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
+  tls: true
   sni: itunes.apple.com
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: SubFree-JP-34
+- name: SubFree-JP-22
   type: vless
   server: 139.162.91.228
   port: 443
@@ -1279,30 +1107,20 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: SubFree-JP-35
+- name: SubFree-JP-23
   type: vless
-  server: 3.114.220.22
-  port: 18007
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-JP-36
-  type: vless
-  server: 3.114.220.22
-  port: 19645
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-JP-37
-  type: vless
-  server: 149.28.29.156
+  server: 139.162.91.182
   port: 443
-  uuid: aa1a9052-720f-4bb0-92be-21b6baf9f386
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
   sni: itunes.apple.com
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: SubFree-JP-38
+- name: SubFree-JP-24
   type: vless
   server: 172.104.86.181
   port: 443
@@ -1315,39 +1133,14 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- name: SubFree-JP-39
-  type: vless
-  server: 172.105.203.15
-  port: 443
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  tls: true
-  sni: itunes.apple.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-40
-  type: vless
-  server: 62.106.75.2
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  sni: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
-    headers:
-      Host: jp3.yohototo.top
-- name: SubFree-JP-41
+- name: SubFree-JP-25
   type: vless
   server: 23.27.11.86
   port: 443
   uuid: e8a346c2-e14c-4f82-876f-367dc19ee541
   tls: true
   sni: jp.burmy.xyz
-- name: SubFree-JP-42
+- name: SubFree-JP-26
   type: vless
   server: 152.69.200.216
   port: 443
@@ -1359,218 +1152,91 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: SubFree-JP-43
+- name: SubFree-JP-27
   type: vless
-  server: 172.237.27.143
+  server: 50.7.159.242
   port: 443
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-  sni: itunes.apple.com
+  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
+  tls: true
+  sni: jp.reddotcorp.org
+- name: SubFree-IN-15
+  type: vless
+  server: 50.7.159.242
+  port: 443
+  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
+  tls: true
+  sni: jp.reddotcorp.org
+- name: SubFree-JP-28
+  type: vless
+  server: 50.7.159.242
+  port: 443
+  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
+  tls: true
+  sni: jp.reddotcorp.org
+- name: SubFree-KR-01
+  type: trojan
+  server: 64.110.70.64
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  tls: true
+  sni: tjsp.hhxaf.cc.cd
   network: ws
   ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-JP-44
-  type: hysteria2
-  server: 8.209.247.109
-  port: 443
-  password: usqmqUKJFIlCmvkCNSY64L3k
-  sni: bing.com
-- name: SubFree-KR-01
-  type: vless
-  server: 3.39.4.109
-  port: 13672
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-KR-02
-  type: vless
-  server: 3.39.4.109
-  port: 13672
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
+    path: /
 - name: SubFree-KR-03
+  type: vless
+  server: 43.164.191.170
+  port: 443
+  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  tls: true
+  sni: krd.80782636.xyz
+  network: ws
+  ws-opts:
+    path: /kw7x2mq9
+    headers:
+      Host: krd.80782636.xyz
+- name: SubFree-KR-04
   type: vless
   server: 43.155.208.90
   port: 443
   uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
   sni: w.fugui.us
-- name: SubFree-KR-04
-  type: vless
-  server: 3.39.4.109
-  port: 18967
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
 - name: SubFree-KR-05
+  type: vless
+  server: 43.155.208.90
+  port: 443
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  sni: w.fugui.us
+- name: SubFree-KR-06
   type: vless
   server: 3.39.4.109
   port: 13672
   uuid: 814bd064-544d-4255-a070-5705c03f6da9
   sni: www.apple.com
-- name: SubFree-KR-06
+- name: SubFree-KR-07
+  type: vless
+  server: 3.39.4.109
+  port: 13672
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
+- name: SubFree-KR-08
   type: vless
   server: 3.39.4.109
   port: 18967
   uuid: 814bd064-544d-4255-a070-5705c03f6da9
   sni: www.apple.com
-- name: SubFree-GB-05
-  type: vless
-  server: 158.220.95.242
-  port: 443
-  uuid: 5980f1e1-970c-43b9-b3e8-a8ddd70ceadc
-  sni: www.samsung.com
-- name: SubFree-GB-06
-  type: vless
-  server: 57.129.138.142
-  port: 8080
-  uuid: 6228ee5b-fe07-4ee5-8300-386cd004eb84
-  sni: icloud.com
-- name: SubFree-KR-07
-  type: vless
-  server: 151.245.106.49
-  port: 2053
-  uuid: a2de9567-9646-45a9-a410-7303a43bdb6c
-  sni: www.cloudflare.com
-- name: SubFree-GB-07
-  type: vless
-  server: 194.150.166.228
-  port: 9443
-  uuid: ff6d2dda-7b90-404e-9951-34b3124bfdfa
-  sni: storage.yandexcloud.net
-- name: SubFree-GB-08
-  type: vless
-  server: 57.129.130.57
-  port: 52014
-  uuid: 201e0019-2e79-4147-8a09-e510d630abeb
-  tls: true
-  sni: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-- name: SubFree-GB-09
-  type: vless
-  server: 158.220.95.242
-  port: 443
-  uuid: 5980f1e1-970c-43b9-b3e8-a8ddd70ceadc
-  sni: www.samsung.com
-- name: SubFree-GB-10
-  type: vless
-  server: 51.89.194.151
-  port: 2053
-  uuid: 8e790f25-1d71-4601-9fb0-d503931dcfca
-  sni: www.apple.com
-- name: SubFree-GB-11
-  type: vless
-  server: 35.177.140.170
-  port: 22223
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: SubFree-RU-06
-  type: vless
-  server: 196.240.125.12
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  tls: true
-  sni: api-v2-6b09ce88.vmagnum.win
-- name: SubFree-DE-33
-  type: vless
-  server: 212.46.33.90
-  port: 443
-  uuid: 71091100-c6ed-41fa-84ac-acf7ff9eeb7f
-  sni: slowkd.sadiepinki.com
-- name: SubFree-GB-12
-  type: vless
-  server: 51.89.194.151
-  port: 2053
-  uuid: 8e790f25-1d71-4601-9fb0-d503931dcfca
-  sni: www.apple.com
-- name: SubFree-GB-13
-  type: vless
-  server: 35.177.140.170
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: SubFree-GB-14
-  type: vless
-  server: 45.91.93.47
-  port: 443
-  uuid: 8197b9b9-8945-460f-99c9-325ef8a8a7c3
-  sni: uk2.gofizz.in
-- name: SubFree-GB-15
-  type: vless
-  server: 51.89.194.151
-  port: 2053
-  uuid: 8e790f25-1d71-4601-9fb0-d503931dcfca
-  sni: www.apple.com
 - name: SubFree-KR-09
   type: vless
-  server: 151.245.106.49
-  port: 2053
-  uuid: a2de9567-9646-45a9-a410-7303a43bdb6c
-  sni: www.cloudflare.com
-- name: SubFree-RU-07
+  server: 3.39.4.109
+  port: 18967
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
+- name: SubFree-KR-10
   type: vless
-  server: 189.74.114.119
-  port: 443
-  uuid: abd5755a-8b77-4ed4-afbd-f2ccbc08e6f5
-  tls: true
-  sni: api.mediaklenov.cc
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3e99d50d5740985d
-- name: SubFree-GB-16
-  type: vless
-  server: 18.175.26.247
-  port: 22223
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: SubFree-PH-01
-  type: vless
-  server: 171.22.183.167
-  port: 443
-  uuid: 04920673-035c-410d-94e4-5b1469d3fb6f
-  tls: true
-  sni: 171.22.183.167
-- name: SubFree-IN-13
-  type: vless
-  server: 51.158.206.25
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-IN-14
-  type: vless
-  server: 51.158.206.34
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-GB-17
-  type: vless
-  server: 57.129.132.223
-  port: 80
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
-  sni: '---@V2ray_confiig'
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: SubFree-GB-18
-  type: vless
-  server: 57.129.132.223
-  port: 80
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
-  sni: '---@external_net---@external_net---@external_net---@external_net---@external_net'
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: SubFree-GB-19
-  type: vless
-  server: 57.129.130.57
-  port: 52014
-  uuid: 201e0019-2e79-4147-8a09-e510d630abeb
-  tls: true
-  sni: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  server: 3.39.4.109
+  port: 13672
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
 - name: SubFree-TW-03
   type: vless
   server: 59.125.69.22
@@ -1583,18 +1249,144 @@ proxies:
     path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
     headers:
       Host: tse1.mm.bing.net
-- name: SubFree-GB-20
+- name: SubFree-IN-16
   type: vless
-  server: 35.177.140.170
-  port: 22224
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: SubFree-GB-21
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: SubFree-KR-12
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: SubFree-GB-04
+  type: vless
+  server: 51.89.194.151
+  port: 2053
+  uuid: 8e790f25-1d71-4601-9fb0-d503931dcfca
+  sni: www.apple.com
+- name: SubFree-KR-13
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: SubFree-GB-05
   type: vless
   server: 158.220.95.242
   port: 443
   uuid: 5980f1e1-970c-43b9-b3e8-a8ddd70ceadc
   sni: www.samsung.com
-- name: SubFree-GB-22
+- name: SubFree-IN-17
+  type: vless
+  server: 51.158.206.20
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-18
+  type: vless
+  server: 51.158.206.25
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-RU-06
+  type: vless
+  server: 147.45.226.155
+  port: 8443
+  uuid: 9ffaf9f7-a2ad-47ef-9256-f607b3b3c6cc
+  tls: true
+  sni: wsnl24.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+- name: SubFree-GB-06
+  type: vless
+  server: 139.59.191.88
+  port: 443
+  uuid: a6c5f4c7-073f-416b-b5e3-4a86ec2d9f22
+  sni: www.stanford.edu
+- name: SubFree-GB-07
+  type: vless
+  server: 144.126.195.184
+  port: 443
+  uuid: e009ee66-9d4f-4e88-b261-f73bc0d77aab
+- name: SubFree-IN-19
+  type: vless
+  server: 51.158.206.20
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-20
+  type: vless
+  server: 51.158.206.20
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-21
+  type: vless
+  server: 51.158.206.29
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-22
+  type: vless
+  server: 51.158.206.93
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-PH-01
+  type: vless
+  server: 37.16.74.45
+  port: 8443
+  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+  sni: www.marktplaats.nl
+- name: SubFree-IN-23
+  type: vless
+  server: 51.158.206.80
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-24
+  type: vless
+  server: 51.158.206.25
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: SubFree-DE-29
+  type: vless
+  server: 84.32.186.112
+  port: 443
+  uuid: 01a21e01-6098-4c3b-a6fd-1a04d64d0c7f
+  sni: api37.betust.net
+- name: SubFree-GB-08
+  type: vless
+  server: 51.89.194.151
+  port: 2053
+  uuid: 8e790f25-1d71-4601-9fb0-d503931dcfca
+  sni: www.apple.com
+- name: SubFree-TW-04
+  type: vless
+  server: 60.248.219.78
+  port: 443
+  uuid: c1c04450-bf71-4049-ad0c-9cf6d94d9f1f
+  tls: true
+  sni: ty986gfazs.cainiaohub.xyz
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
+    headers:
+      Host: ty986gfazs.cainiaohub.xyz
+- name: SubFree-GB-09
   type: vless
   server: 57.129.132.223
   port: 80
@@ -1603,7 +1395,189 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: SubFree-GB-23
+- name: SubFree-IN-25
+  type: vless
+  server: 51.158.206.25
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-26
+  type: vless
+  server: 51.158.206.25
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-27
+  type: vless
+  server: 51.158.206.29
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-28
+  type: vless
+  server: 51.158.206.34
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-29
+  type: vless
+  server: 51.158.206.8
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-GB-10
+  type: vless
+  server: 57.129.132.223
+  port: 80
+  uuid: 9e20b04d-5a81-4e16-b421-01e502f0aac6
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: google.com
+- name: SubFree-GB-11
+  type: vless
+  server: 35.176.169.202
+  port: 22222
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: SubFree-HK-02
+  type: vless
+  server: 38.207.178.28
+  port: 20086
+  uuid: 11a2709f-a1aa-4b97-9212-4d5cb0c83e53
+  sni: www.paypal.com
+- name: SubFree-GB-12
+  type: vless
+  server: 57.129.130.57
+  port: 52014
+  uuid: 201e0019-2e79-4147-8a09-e510d630abeb
+  tls: true
+  sni: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+- name: SubFree-GB-13
+  type: vless
+  server: 57.129.138.142
+  port: 8080
+  uuid: 6228ee5b-fe07-4ee5-8300-386cd004eb84
+  sni: icloud.com
+- name: SubFree-RU-07
+  type: vless
+  server: 95.129.236.252
+  port: 443
+  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
+  tls: true
+  sni: azs.benz.ink
+  network: ws
+  ws-opts:
+    path: /api/v2/camera/events/8f4c2d
+- name: SubFree-HK-03
+  type: vless
+  server: 210.0.244.192
+  port: 443
+  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
+  sni: cloudflare.com
+- name: SubFree-GB-14
+  type: vless
+  server: 194.150.166.228
+  port: 9443
+  uuid: ff6d2dda-7b90-404e-9951-34b3124bfdfa
+  sni: storage.yandexcloud.net
+- name: SubFree-PH-02
+  type: vless
+  server: 171.22.183.167
+  port: 443
+  uuid: 04920673-035c-410d-94e4-5b1469d3fb6f
+  tls: true
+  sni: 171.22.183.167
+- name: SubFree-GB-15
+  type: vless
+  server: 57.129.130.57
+  port: 52014
+  uuid: 201e0019-2e79-4147-8a09-e510d630abeb
+  tls: true
+  sni: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+- name: SubFree-IN-30
+  type: vless
+  server: 37.16.74.45
+  port: 8443
+  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+  sni: www.marktplaats.nl
+- name: SubFree-DE-30
+  type: vless
+  server: 45.129.242.56
+  port: 443
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  sni: www.cloudflare.com
+- name: SubFree-GB-16
+  type: vless
+  server: 57.129.132.223
+  port: 80
+  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  sni: '---@external_net---@external_net---@external_net---@external_net---@external_net'
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: SubFree-DE-31
+  type: vless
+  server: 78.17.215.141
+  port: 443
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  sni: de15-r.bankai.party
+- name: SubFree-RU-08
+  type: vless
+  server: 185.231.204.70
+  port: 8443
+  uuid: 318d9cc0-248f-4f44-b79a-1ba4fda95c08
+  sni: www.aegon.com
+- name: SubFree-GB-17
+  type: vless
+  server: 195.206.235.139
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  sni: fc82dfx.nl8.h1clayd.click
+- name: SubFree-GB-18
+  type: vless
+  server: 45.43.153.33
+  port: 443
+  uuid: d6752c6b-80ae-4a91-b446-bb330f7f8177
+  sni: www.foxsports.com
+- name: SubFree-IN-31
+  type: vless
+  server: 68.221.177.135
+  port: 2083
+  uuid: 52a5a29f-c162-411a-8a37-a3f11b0dc537
+  sni: www.apple.com
+- name: SubFree-DE-32
+  type: vless
+  server: 109.176.202.177
+  port: 443
+  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
+  sni: delivery.mp.microsoft.com
+- name: SubFree-DE-33
+  type: vless
+  server: 109.176.202.177
+  port: 443
+  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
+  sni: delivery.mp.microsoft.com
+- name: SubFree-GB-19
+  type: vless
+  server: 57.129.132.223
+  port: 80
+  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  sni: '---@V2ray_confiig'
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: SubFree-GB-20
   type: vless
   server: 57.129.132.223
   port: 80
@@ -1614,356 +1588,11 @@ proxies:
     path: /vless/
 - name: SubFree-DE-34
   type: vless
-  server: 45.154.96.24
+  server: 93.123.101.198
   port: 443
-  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
-  sni: firmwaresign.partners.nvidia.com
-- name: SubFree-GB-24
-  type: vless
-  server: 57.129.132.223
-  port: 80
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
-  sni: '---@external_net---@external_net---@external_net---@external_net---@external_net'
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: SubFree-IN-15
-  type: vless
-  server: 138.124.70.41
-  port: 14430
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  sni: 138.124.70.41
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
-- name: SubFree-GB-25
-  type: vless
-  server: 82.152.18.32
-  port: 443
-  uuid: a61ce788-6cfe-4bbe-9f81-155ea8fa8e16
-  tls: true
-  sni: diyichongdi.us.ci
-- name: SubFree-DE-35
-  type: vless
-  server: 163.245.42.56
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  sni: mother-earth.fyi
-- name: SubFree-GB-26
-  type: vless
-  server: 18.175.26.247
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: SubFree-GB-27
-  type: vless
-  server: 18.175.26.247
-  port: 22224
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: SubFree-IN-16
-  type: vless
-  server: 163.172.213.174
-  port: 80
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: SC-TheNetherlands2.09vpn.com
-- name: SubFree-DE-36
-  type: vless
-  server: 51.158.206.103
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  tls: true
-  sni: fuck.rkn
-- name: SubFree-GB-28
-  type: vless
-  server: 5.104.74.117
-  port: 8443
-  uuid: 6d477a1e-40ec-4e27-940a-d398092e63af
-  sni: uk-room05.filesnap.tech
-- name: SubFree-GB-29
-  type: vless
-  server: 195.206.235.74
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  sni: 80cb66x.nl13.h1clayd.click
-- name: SubFree-DE-37
-  type: vless
-  server: 80.240.18.227
-  port: 10051
-  uuid: d161dcf1-fde2-44cc-b08d-d8944895e842
-  tls: true
-  sni: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-- name: SubFree-HK-02
-  type: vless
-  server: 170.168.32.125
-  port: 443
-  uuid: 148917bd-0b37-42b8-98f4-aa94ca73e75a
-  sni: travel.yandex.ru
-- name: SubFree-IN-17
-  type: vless
-  server: 191.44.118.152
-  port: 443
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  sni: node-de.webstealing.cc
-- name: SubFree-IN-18
-  type: vless
-  server: 45.154.96.24
-  port: 443
-  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
-  sni: firmwaresign.partners.nvidia.com
-- name: SubFree-IN-19
-  type: vless
-  server: 163.245.42.56
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  sni: mother-earth.fyi
-- name: SubFree-DE-38
-  type: vless
-  server: 83.243.86.209
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  sni: durov.sky-vault.top
-- name: SubFree-DE-39
-  type: vless
-  server: 191.44.118.152
-  port: 443
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  sni: node-de.webstealing.cc
-- name: SubFree-DE-40
-  type: vless
-  server: 9.247.23.209
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  sni: mother-earth.fyi
-- name: SubFree-IN-20
-  type: vless
-  server: 62.210.91.10
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-IN-21
-  type: vless
-  server: 62.210.91.10
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-IN-22
-  type: vless
-  server: 92.118.206.218
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  sni: dur.sky-vault.top
-- name: SubFree-DE-41
-  type: vless
-  server: 92.118.206.218
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  sni: dur.sky-vault.top
-- name: SubFree-DE-42
-  type: vless
-  server: 92.118.206.218
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  sni: dur.sky-vault.top
-- name: SubFree-DE-43
-  type: vless
-  server: 92.118.206.218
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  sni: dur.sky-vault.top
-- name: SubFree-DE-44
-  type: vless
-  server: 31.76.127.59
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  tls: true
-  sni: v9-eim.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-- name: SubFree-DE-45
-  type: vless
-  server: 37.114.50.157
-  port: 4002
-  uuid: 00000000-0000-4000-8000-000000000000
-  tls: true
-  sni: sub.mot.ip-ddns.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sub.mot.ip-ddns.com
-- name: SubFree-DE-46
-  type: vless
-  server: 80.240.18.227
-  port: 10051
-  uuid: 711b6476-63fc-4f01-b4e0-d44e17d79383
-  tls: true
-  sni: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-- name: SubFree-GB-30
-  type: vless
-  server: 187.7.205.47
-  port: 443
-  uuid: a55c7536-980a-4d82-abd0-f14909f2489e
-  sni: static-uk.song69.fun
-- name: SubFree-GB-31
-  type: vless
-  server: 195.206.235.139
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  sni: fc82dfx.nl8.h1clayd.click
-- name: SubFree-DE-47
-  type: vless
-  server: 80.240.18.227
-  port: 10051
-  uuid: f4d859eb-abc6-4c57-9eee-8fe9e2ef0f94
-  tls: true
-  sni: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
-- name: SubFree-IN-23
-  type: vless
-  server: 51.158.206.25
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-IN-24
-  type: vless
-  server: 51.158.206.93
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-IN-25
-  type: vless
-  server: 51.194.118.38
-  port: 443
-  uuid: 7ff1e7e1-2b5a-4e53-ae77-1516f9eb7754
-  tls: true
-  sni: a1259.ve8nzuk.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 50a5f706c8ea4433838a207d435fbf031b008a9a
-- name: SubFree-IN-26
-  type: vless
-  server: 139.28.241.152
-  port: 443
-  uuid: a38f5da6-ce38-4270-9ced-12a4df9b2811
-  tls: true
-  sni: origin2.pd-service.shop
-- name: SubFree-TR-01
-  type: vless
-  server: 139.28.241.152
-  port: 443
-  uuid: a38f5da6-ce38-4270-9ced-12a4df9b2811
-  tls: true
-  sni: origin2.pd-service.shop
-- name: SubFree-DE-48
-  type: vless
-  server: 88.216.220.88
-  port: 443
-  uuid: a8e3155b-ceb1-4fcb-bc0c-2e77ec005401
-  sni: files.noneok.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-- name: SubFree-DE-49
-  type: vless
-  server: 109.176.202.177
-  port: 443
-  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
-  sni: delivery.mp.microsoft.com
-- name: SubFree-IN-27
-  type: vless
-  server: 163.245.42.56
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  sni: mother-earth.fyi
-- name: SubFree-DE-50
-  type: vless
-  server: 163.245.42.56
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  sni: mother-earth.fyi
-- name: SubFree-IN-28
-  type: vless
-  server: 92.118.206.218
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  sni: dur.sky-vault.top
-- name: SubFree-IN-29
-  type: vless
-  server: 196.240.125.12
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  tls: true
-  sni: api-v2-6b09ce88.vmagnum.win
-- name: SubFree-IN-30
-  type: vless
-  server: 51.158.206.25
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-RU-08
-  type: vless
-  server: 185.231.204.70
-  port: 8443
-  uuid: 318d9cc0-248f-4f44-b79a-1ba4fda95c08
-  sni: www.aegon.com
-- name: SubFree-GB-32
-  type: vless
-  server: 185.236.8.42
-  port: 443
-  uuid: 379b1f28-8109-43bc-9317-8f1f24cdc85b
-  tls: true
-  sni: edge-tr.lindenpixel.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: SubFree-GB-34
-  type: vless
-  server: 195.206.235.139
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  sni: 717252g.nl8.h1clayd.click
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
-- name: SubFree-IN-31
-  type: vless
-  server: 147.45.47.101
-  port: 8443
-  uuid: 27f26dee-9cf1-4cca-93f8-9ac23d311408
-  sni: apple.com
-- name: SubFree-IN-32
-  type: vless
-  server: 51.158.206.103
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-IN-33
-  type: vless
-  server: 51.158.206.20
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-HK-03
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  sni: de14-r.bankai.party
+- name: SubFree-HK-04
   type: vless
   server: 216.236.51.44
   port: 1891
@@ -1976,211 +1605,490 @@ proxies:
     path: /flow=
     headers:
       Host: senflarelink-node-71i.pages.dev
-- name: SubFree-IN-34
+- name: SubFree-HK-05
   type: vless
-  server: 51.158.206.25
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- name: SubFree-GB-35
+  server: 8.210.92.38
+  port: 443
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  sni: www.ebay.com
+- name: SubFree-HK-06
+  type: vless
+  server: 8.210.92.38
+  port: 443
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  sni: www.ebay.com
+- name: SubFree-JP-30
+  type: hysteria2
+  server: 8.209.247.109
+  port: 443
+  password: usqmqUKJFIlCmvkCNSY64L3k
+  sni: bing.com
+- name: SubFree-GB-21
+  type: vless
+  server: 45.91.93.47
+  port: 443
+  uuid: 8197b9b9-8945-460f-99c9-325ef8a8a7c3
+  sni: uk2.gofizz.in
+- name: SubFree-GB-22
+  type: vless
+  server: 57.129.132.223
+  port: 80
+  uuid: 9e20b04d-5a81-4e16-b421-01e502f0aac6
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: google.com
+- name: SubFree-DE-35
+  type: vless
+  server: 139.28.241.152
+  port: 443
+  uuid: a38f5da6-ce38-4270-9ced-12a4df9b2811
+  tls: true
+  sni: origin2.pd-service.shop
+- name: SubFree-GB-23
   type: vless
   server: 195.206.235.74
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   sni: f0d7aft.nl13.h1clayd.click
-- name: SubFree-GB-36
+- name: SubFree-HK-07
   type: vless
-  server: 138.124.125.193
-  port: 10444
-  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
-  sni: ads.x5.ru
-- name: SubFree-IN-35
-  type: vless
-  server: 51.158.206.29
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-TW-05
-  type: vless
-  server: 185.121.179.122
+  server: 128.1.12.19
   port: 443
-  uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
-  sni: de.stream-node6.com
-- name: SubFree-IN-36
+  uuid: daf0c4cb-3541-4f20-bc71-cc9d94bb17bc
+  sni: www.bing.com
+- name: SubFree-HK-08
   type: vless
-  server: 212.192.3.63
+  server: 210.0.244.192
+  port: 443
+  uuid: e94942af-e33f-4b1b-8b36-c1a8518d71c3
+  sni: cloudflare.com
+- name: SubFree-IN-32
+  type: vless
+  server: 191.44.118.152
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  sni: node-de.webstealing.cc
+- name: SubFree-DE-36
+  type: vless
+  server: 193.111.248.54
+  port: 443
+  uuid: a8e5585a-6020-4649-a364-c1ebf3a40548
+  sni: tagderdeutscheneinheit.de
+- name: SubFree-DE-37
+  type: vless
+  server: 193.111.248.54
+  port: 443
+  uuid: a8e5585a-6020-4649-a364-c1ebf3a40548
+  sni: tagderdeutscheneinheit.de
+- name: SubFree-DE-38
+  type: vless
+  server: 31.77.9.90
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  sni: lesson134.schoolpizorbz.xyz
+- name: SubFree-DE-39
+  type: vless
+  server: 31.76.127.59
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  tls: true
+  sni: v9-eim.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+- name: SubFree-HK-09
+  type: vless
+  server: 8.217.1.203
+  port: 8443
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  sni: www.apple.com
+- name: SubFree-DE-40
+  type: vless
+  server: 191.44.118.152
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  sni: node-de.webstealing.cc
+- name: SubFree-DE-41
+  type: vless
+  server: 45.154.96.24
+  port: 443
+  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
+  sni: firmwaresign.partners.nvidia.com
+- name: SubFree-GB-24
+  type: vless
+  server: 104.164.82.74
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  sni: mother-earth.fyi
+- name: SubFree-GB-25
+  type: vless
+  server: 195.206.235.139
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  sni: 717252g.nl8.h1clayd.click
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- name: SubFree-GB-26
+  type: vless
+  server: 195.206.235.74
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  sni: 80cb66x.nl13.h1clayd.click
+- name: SubFree-DE-42
+  type: vless
+  server: 45.129.242.56
+  port: 443
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  sni: www.cloudflare.com
+- name: SubFree-HK-10
+  type: vless
+  server: 170.168.32.125
+  port: 443
+  uuid: 148917bd-0b37-42b8-98f4-aa94ca73e75a
+  sni: travel.yandex.ru
+- name: SubFree-DE-43
+  type: vless
+  server: 88.216.70.125
+  port: 443
+  uuid: 88e79aa6-f431-4453-8dcc-652a0c747198
+  tls: true
+  sni: o685y.save-node.com
+  network: ws
+  ws-opts:
+    path: /api/se1k2rfxlsuer3ry4u6e84kl8rqp721p
+    headers:
+      Host: o685y.save-node.com
+- name: SubFree-IN-33
+  type: vless
+  server: 132.243.242.115
   port: 9543
   uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
   sni: storage.yandexcloud.net
-- name: SubFree-IN-37
+- name: SubFree-DE-44
   type: vless
-  server: 82.152.18.32
+  server: 9.247.23.209
   port: 443
-  uuid: a61ce788-6cfe-4bbe-9f81-155ea8fa8e16
-  tls: true
-  sni: diyichongdi.us.ci
-- name: SubFree-IN-38
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  sni: mother-earth.fyi
+- name: SubFree-DE-45
   type: vless
-  server: 109.176.202.177
-  port: 443
-  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
-  sni: delivery.mp.microsoft.com
-- name: SubFree-TW-07
-  type: vless
-  server: 154.40.61.186
+  server: 83.243.86.209
   port: 8443
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  sni: durov.sky-vault.top
+- name: SubFree-DE-46
+  type: vless
+  server: 83.243.86.215
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  sni: durov.sky-vault.top
+- name: SubFree-DE-47
+  type: vless
+  server: 2.59.183.167
+  port: 443
+  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
   tls: true
-  sni: senflarelink-node-wj1gsa.pages.dev
+  sni: www.samsung.com
+- name: SubFree-DE-48
+  type: vless
+  server: 37.114.50.157
+  port: 4002
+  uuid: 00000000-0000-4000-8000-000000000000
+  tls: true
+  sni: sub.mot.ip-ddns.com
   network: ws
   ws-opts:
-    path: /flow=fp=chrome
+    path: /
     headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-- name: SubFree-GB-37
+      Host: sub.mot.ip-ddns.com
+- name: SubFree-DE-49
+  type: vless
+  server: 178.20.28.5
+  port: 8443
+  uuid: 4fabeed0-790e-9724-8f12-138ed31ac60e
+  sni: res.cdn.office.net
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
+- name: SubFree-DE-50
+  type: vless
+  server: 95.85.232.83
+  port: 2087
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  sni: trips.blog-forme.ru
+- name: SubFree-KR-14
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: a2de9567-9646-45a9-a410-7303a43bdb6c
+  sni: www.cloudflare.com
+- name: SubFree-GB-27
+  type: vless
+  server: 136.176.68.34
+  port: 443
+  uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
+  sni: www.apple.com
+- name: SubFree-IN-34
+  type: vless
+  server: 139.28.241.152
+  port: 443
+  uuid: a38f5da6-ce38-4270-9ced-12a4df9b2811
+  tls: true
+  sni: origin2.pd-service.shop
+- name: SubFree-IN-35
+  type: vless
+  server: 45.154.96.24
+  port: 443
+  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
+  sni: firmwaresign.partners.nvidia.com
+- name: SubFree-IN-36
+  type: vless
+  server: 92.118.206.218
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  sni: dur.sky-vault.top
+- name: SubFree-IN-37
+  type: vless
+  server: 92.118.206.218
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  sni: dur.sky-vault.top
+- name: SubFree-GB-28
+  type: vless
+  server: 136.176.68.34
+  port: 443
+  uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
+  tls: true
+  sni: www.apple.com
+- name: SubFree-GB-29
   type: vless
   server: 130.12.242.106
   port: 443
   uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
   tls: true
   sni: deepl.com
-- name: SubFree-GB-38
+- name: SubFree-GB-30
   type: vless
-  server: 82.39.171.12
+  server: 195.206.235.72
   port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  sni: yahoo.com
-- name: SubFree-TH-01
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  sni: 71b840t.de7.h1clayd.click
+- name: SubFree-GB-31
   type: vless
-  server: 152.233.35.228
+  server: 5.104.74.117
   port: 8443
-  uuid: 394f6981-a782-4779-9a85-e6cf22935d93
-  tls: true
-  sni: de1.fromblancwithlove.com
-- name: SubFree-IN-39
+  uuid: 6d477a1e-40ec-4e27-940a-d398092e63af
+  sni: uk-room05.filesnap.tech
+- name: SubFree-GB-32
   type: vless
-  server: 62.210.91.10
+  server: 51.89.194.151
+  port: 2053
+  uuid: 8e790f25-1d71-4601-9fb0-d503931dcfca
+  sni: www.apple.com
+- name: SubFree-KR-15
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: a2de9567-9646-45a9-a410-7303a43bdb6c
+  sni: www.cloudflare.com
+- name: SubFree-IN-38
+  type: vless
+  server: 51.158.206.93
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   sni: fuck.rkn
+- name: SubFree-IN-39
+  type: vless
+  server: 51.158.206.98
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-GB-33
+  type: vless
+  server: 158.220.95.242
+  port: 443
+  uuid: 5980f1e1-970c-43b9-b3e8-a8ddd70ceadc
+  sni: www.samsung.com
 - name: SubFree-IN-40
+  type: vless
+  server: 212.192.3.63
+  port: 9543
+  uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
+  sni: storage.yandexcloud.net
+- name: SubFree-IN-41
   type: vless
   server: 92.118.206.218
   port: 8443
   uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
   sni: dur.sky-vault.top
-- name: SubFree-IN-41
-  type: vless
-  server: 87.120.92.186
-  port: 2087
-  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-- name: SubFree-IN-42
-  type: vless
-  server: 199.232.169.135
-  port: 80
-  uuid: f408696c-cdbe-49a1-90e9-ab602003315c
-  sni: speedtest.net
-  network: ws
-  ws-opts:
-    path: /MinoVpnCh?ed=2048
-    headers:
-      Host: googleb.net
-- name: SubFree-KR-10
-  type: trojan
-  server: 64.110.70.64
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  tls: true
-  sni: tjsp.hhxaf.cc.cd
-  network: ws
-  ws-opts:
-    path: /
 - name: SubFree-RU-09
   type: vless
   server: 147.45.47.101
   port: 8443
   uuid: 27f26dee-9cf1-4cca-93f8-9ac23d311408
   sni: apple.com
-- name: SubFree-HK-04
-  type: vless
-  server: 128.1.12.19
-  port: 443
-  uuid: daf0c4cb-3541-4f20-bc71-cc9d94bb17bc
-  sni: www.bing.com
-- name: SubFree-IN-43
-  type: vless
-  server: 150.251.143.253
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  sni: 4935e4t.de25.h1clayd.click
-- name: SubFree-IN-44
-  type: vless
-  server: 62.210.91.2
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  sni: fuck.rkn
-- name: SubFree-PH-02
-  type: vless
-  server: 87.120.92.186
-  port: 2087
-  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  sni: maps.blog-forme.ru
-- name: SubFree-IN-45
+- name: SubFree-GB-34
   type: vless
   server: 82.39.171.12
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   sni: yahoo.com
-- name: SubFree-IN-46
+- name: SubFree-PH-03
   type: vless
-  server: 81.95.4.189
+  server: 171.22.183.167
   port: 443
-  uuid: b585dc5e-55bf-4a8b-913a-27c9ccac05c3
+  uuid: 04920673-035c-410d-94e4-5b1469d3fb6f
   tls: true
-  sni: bab-6.site
+- name: SubFree-IN-42
+  type: vless
+  server: 62.210.91.10
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-RU-10
+  type: vless
+  server: 191.217.215.186
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  sni: 191.217.215.186
+- name: SubFree-RU-11
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+- name: SubFree-RU-12
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  sni: st3b6e5.rumedia-cdn.com
   network: ws
   ws-opts:
-    path: /vws/
-    headers:
-      Host: bab-6.site
-- name: SubFree-IN-47
+    path: /cdn/v3/live
+- name: SubFree-IN-43
+  type: vless
+  server: 62.210.91.2
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-PH-04
   type: vless
   server: 87.120.92.186
   port: 2087
   uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   sni: maps.blog-forme.ru
+- name: SubFree-PH-05
+  type: vless
+  server: 185.121.179.122
+  port: 443
+  uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
+  sni: de.stream-node6.com
+- name: SubFree-IN-44
+  type: vless
+  server: 163.245.42.56
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  sni: mother-earth.fyi
+- name: SubFree-IN-45
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  sni: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+- name: SubFree-IN-46
+  type: vless
+  server: 87.120.92.186
+  port: 2087
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  sni: maps.blog-forme.ru
+- name: SubFree-RU-13
+  type: vless
+  server: 48.103.133.47
+  port: 8443
+  uuid: 2ed34e7c-45c5-4e0e-bcab-42fe99a7bd25
+  sni: apple.com
+- name: SubFree-GB-35
+  type: vless
+  server: 195.206.235.202
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  sni: 4935e4t.de25.h1clayd.click
+- name: SubFree-RU-15
+  type: vless
+  server: 191.217.215.228
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+- name: SubFree-IN-47
+  type: vless
+  server: 150.251.143.253
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  sni: 4935e4t.de25.h1clayd.click
 - name: SubFree-IN-48
   type: vless
-  server: 92.223.124.29
-  port: 443
-  uuid: e1034c59-c944-4a60-bdba-8f9cea0324b1
-  tls: true
-  sni: speedtest-fr5.gcore.com
-  network: ws
-  ws-opts:
-    path: /telegram?ed=2048
-    headers:
-      Host: zema-brand.ir
-- name: SubFree-GB-39
+  server: 62.210.91.2
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  sni: fuck.rkn
+- name: SubFree-IN-49
   type: vless
-  server: 185.236.8.42
-  port: 443
-  uuid: 379b1f28-8109-43bc-9317-8f1f24cdc85b
-  tls: true
-  sni: edge-tr.lindenpixel.com
+  server: 152.228.139.33
+  port: 35108
+  uuid: 81dc0b61-f9fe-4ad6-8b4e-b8c067b73712
+  sni: www.nvidia.com
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc
-- name: SubFree-RU-10
+    grpc-service-name: grpc-common3
+- name: SubFree-PH-06
   type: vless
-  server: 95.129.236.252
+  server: 138.124.37.196
   port: 443
-  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
+  uuid: 97daeafa-0744-38a0-9441-74d6cdb63e80
+  sni: lg.hel.play2go.cloud
+- name: SubFree-IN-50
+  type: vless
+  server: 109.176.202.177
+  port: 443
+  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
+  sni: delivery.mp.microsoft.com
+- name: SubFree-GB-36
+  type: vless
+  server: 140.225.209.152
+  port: 2083
+  uuid: 00947839-40de-4e3f-a6e5-0570c16b4bce
   tls: true
-  sni: azs.benz.ink
+  sni: speedtestmark.com
   network: ws
   ws-opts:
-    path: /api/v2/camera/events/8f4c2d
-- name: SubFree-GB-40
+    path: /vless-ws
+- name: SubFree-RU-16
+  type: vless
+  server: 189.74.114.119
+  port: 443
+  uuid: abd5755a-8b77-4ed4-afbd-f2ccbc08e6f5
+  tls: true
+  sni: api.mediaklenov.cc
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3e99d50d5740985d
+- name: SubFree-RU-17
+  type: vless
+  server: 48.103.133.47
+  port: 8443
+  uuid: 2ed34e7c-45c5-4e0e-bcab-42fe99a7bd25
+  sni: apple.com
+- name: SubFree-GB-37
   type: vless
   server: 185.146.234.242
   port: 443
@@ -2192,85 +2100,119 @@ proxies:
     path: /
     headers:
       Host: www.nihaoyun.top
-- name: SubFree-GB-41
+- name: SubFree-RU-18
   type: vless
-  server: 138.124.125.193
-  port: 10444
-  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
-  sni: ads.x5.ru
-- name: SubFree-RU-11
+  server: 196.240.125.12
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  sni: api-v2-6b09ce88.vmagnum.win
+- name: SubFree-PH-07
+  type: vless
+  server: 195.206.235.72
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  sni: 71b840t.de7.h1clayd.click
+- name: SubFree-RU-19
   type: vless
   server: 48.103.133.47
   port: 8443
   uuid: 2ed34e7c-45c5-4e0e-bcab-42fe99a7bd25
   sni: apple.com
-- name: SubFree-HK-05
+- name: SubFree-KR-16
   type: vless
-  server: 38.207.178.28
-  port: 20086
-  uuid: 11a2709f-a1aa-4b97-9212-4d5cb0c83e53
-  sni: www.paypal.com
-- name: SubFree-GB-42
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: SubFree-TH-01
+  type: vless
+  server: 152.233.35.228
+  port: 8443
+  uuid: 394f6981-a782-4779-9a85-e6cf22935d93
+  tls: true
+  sni: de1.fromblancwithlove.com
+- name: SubFree-GB-38
+  type: trojan
+  server: 151.101.56.7
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: ssl.fastly.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+    headers:
+      Host: mitivpn---ss--s---mitivpn-2.global.ssl.fastly.net
+- name: SubFree-RU-20
+  type: vless
+  server: 130.49.188.120
+  port: 443
+  uuid: 08452ee9-1653-4d08-8d83-6cb0528dad13
+  sni: dk-1.alpha-ai-studio.com
+- name: SubFree-GB-39
   type: vless
   server: 140.225.209.131
   port: 11443
   uuid: 2462c208-e2e8-4071-95a7-afaae3ab9f0d
   sni: 140.225.209.130
-- name: SubFree-GB-43
+- name: SubFree-GB-40
   type: vless
   server: 140.225.209.171
   port: 11443
   uuid: 2462c208-e2e8-4071-95a7-afaae3ab9f0d
   sni: 140.225.209.170
-- name: SubFree-GB-44
-  type: vless
-  server: 45.43.153.33
-  port: 443
-  uuid: d6752c6b-80ae-4a91-b446-bb330f7f8177
-  sni: www.foxsports.com
-- name: SubFree-RU-12
-  type: vless
-  server: 37.235.247.81
-  port: 8443
-  uuid: 2ae0670d-0bdf-409e-9a55-4e970252d378
-  sni: apple.com
-- name: SubFree-RU-13
+- name: SubFree-RU-21
   type: vless
   server: 48.103.133.47
   port: 8443
   uuid: 2ed34e7c-45c5-4e0e-bcab-42fe99a7bd25
   sni: apple.com
-- name: SubFree-IN-49
-  type: vless
-  server: 199.232.169.135
+- name: SubFree-GB-41
+  type: trojan
+  server: 151.101.56.7
   port: 443
-  uuid: f408696c-cdbe-49a1-90e9-ab602003315c
+  password: MiTiVPN
   tls: true
-  sni: speedtest.net
+  sni: ssl.fastly.com
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /MinoVpnCh?ed=2048
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
     headers:
-      Host: googleb.net
-- name: SubFree-RU-14
+      Host: mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+- name: SubFree-KR-17
   type: vless
-  server: 145.249.109.248
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  sni: 152.69.226.63
+  network: ws
+  ws-opts: {}
+- name: SubFree-KR-18
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts: {}
+- name: SubFree-GB-42
+  type: vless
+  server: 82.152.18.32
   port: 443
-  uuid: 5dd4822d-b8dc-49dd-84b6-c3ea44ef42f7
-  sni: mcsp.67resserv67.info
-- name: SubFree-RU-15
-  type: vless
-  server: 191.217.215.186
-  port: 2053
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  uuid: a61ce788-6cfe-4bbe-9f81-155ea8fa8e16
   tls: true
-  sni: 191.217.215.186
-- name: SubFree-RU-17
+  sni: diyichongdi.us.ci
+- name: SubFree-GB-43
   type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-- name: SubFree-RU-18
+  server: 185.222.30.149
+  port: 443
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  sni: nemicro473.nashjournal1.com
+- name: SubFree-RU-22
   type: vless
   server: 191.217.215.228
   port: 2096
@@ -2282,170 +2224,42 @@ proxies:
     path: /cdn/v3/live
     headers:
       Host: st3b6e5.rumedia-cdn.com
+- name: SubFree-PH-08
+  type: vless
+  server: 178.17.52.31
+  port: 2087
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  sni: maps.blog-forme.ru
+- name: SubFree-RU-23
+  type: vless
+  server: 145.249.109.248
+  port: 443
+  uuid: 5dd4822d-b8dc-49dd-84b6-c3ea44ef42f7
+  sni: mcsp.67resserv67.info
+- name: SubFree-GB-44
+  type: vless
+  server: 45.131.184.173
+  port: 8443
+  uuid: 5f2ed397-c31b-47c0-bc99-6301526de308
+  sni: de8.devtalks.pro
+- name: SubFree-RU-24
+  type: vless
+  server: 37.235.247.81
+  port: 8443
+  uuid: 2ae0670d-0bdf-409e-9a55-4e970252d378
+  sni: apple.com
 - name: SubFree-GB-45
   type: vless
   server: 185.168.195.211
   port: 21527
   uuid: 32ed7262-74d2-40ea-a038-6bf074bc463e
   sni: www.apple.com
-- name: SubFree-RU-19
+- name: SubFree-JP-31
   type: vless
-  server: 48.103.133.47
+  server: 185.112.56.83
   port: 8443
-  uuid: 2ed34e7c-45c5-4e0e-bcab-42fe99a7bd25
-  sni: apple.com
-- name: SubFree-IN-50
-  type: vless
-  server: 135.136.33.134
-  port: 8443
-  uuid: 9a597d68-6688-4046-bf24-a5a541e115e0
-  sni: www.apple.com
-- name: SubFree-RU-20
-  type: vless
-  server: 48.103.133.47
-  port: 8443
-  uuid: 2ed34e7c-45c5-4e0e-bcab-42fe99a7bd25
-  sni: apple.com
-- name: SubFree-RU-21
-  type: vless
-  server: 145.249.109.248
-  port: 443
-  uuid: 5dd4822d-b8dc-49dd-84b6-c3ea44ef42f7
-  sni: mcsp.67resserv67.info
-- name: SubFree-GB-46
-  type: vless
-  server: 195.206.235.202
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  sni: 4935e4t.de25.h1clayd.click
-- name: SubFree-GB-47
-  type: vless
-  server: 195.206.235.72
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  sni: 71b840t.de7.h1clayd.click
-- name: SubFree-RU-22
-  type: vless
-  server: 37.235.247.81
-  port: 8443
-  uuid: 2ae0670d-0bdf-409e-9a55-4e970252d378
-  sni: apple.com
-- name: SubFree-PH-03
-  type: vless
-  server: 46.29.255.123
-  port: 59539
-  uuid: 30572b57-f5ab-4eb8-82d4-a24d399b99f6
-  sni: cloudflare-dns.com
-- name: SubFree-RU-23
-  type: vless
-  server: 80.66.78.227
-  port: 443
-  uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-  sni: cdn-se.alohaapp.uk
-- name: SubFree-TW-08
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  sni: 138-124-86-230.sslip.io
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: SubFree-RU-24
-  type: vless
-  server: 80.66.78.227
-  port: 443
-  uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-  sni: cdn-se.alohaapp.uk
-- name: SubFree-RU-25
-  type: vless
-  server: 165.231.157.126
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  sni: api-6b04608f.adhil.uk
-- name: SubFree-RU-26
-  type: vless
-  server: 165.231.157.126
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  sni: api-6b04608f.adhil.uk
-- name: SubFree-SG-02
-  type: vless
-  server: 194.233.67.103
-  port: 2053
-  uuid: 100cfbe2-afd5-40cf-84df-063b010ee759
-  sni: www.apple.com
-- name: SubFree-SG-03
-  type: vless
-  server: 194.233.67.103
-  port: 2053
-  uuid: 100cfbe2-afd5-40cf-84df-063b010ee759
-  sni: www.apple.com
-- name: SubFree-RU-27
-  type: vless
-  server: 80.66.78.227
-  port: 443
-  uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-  sni: cdn-se.alohaapp.uk
-- name: SubFree-SG-04
-  type: vless
-  server: 140.245.120.16
-  port: 443
-  uuid: 92d67828-4c56-4795-af5a-f387651380dc
-  tls: true
-  sni: trackydev.site
-  network: ws
-  ws-opts:
-    headers:
-      Host: trackydev.site
-- name: SubFree-SG-05
-  type: vless
-  server: 139.180.221.53
-  port: 443
-  uuid: 2b30d0df-6ebe-4aed-9bad-b7c554e35e1d
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-SG-06
-  type: vless
-  server: 149.28.152.20
-  port: 443
-  uuid: e17ca473-bd02-4fe6-873f-5866d729b0a3
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-SG-07
-  type: vless
-  server: 149.28.152.20
-  port: 443
-  uuid: e17ca473-bd02-4fe6-873f-5866d729b0a3
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-SG-08
-  type: vless
-  server: 139.180.221.53
-  port: 443
-  uuid: 2b30d0df-6ebe-4aed-9bad-b7c554e35e1d
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-HK-06
+  uuid: 019832a7-9376-445a-ba66-76ee9df0685d
+- name: SubFree-HK-11
   type: vless
   server: 103.148.73.173
   port: 8443
@@ -2455,43 +2269,98 @@ proxies:
   network: ws
   ws-opts:
     path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
+- name: SubFree-RU-25
+  type: vless
+  server: 193.160.141.27
+  port: 443
+  uuid: fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87
+  sni: abuse.ozon.ru
+- name: SubFree-GB-46
+  type: trojan
+  server: 151.101.56.6
+  port: 443
+  password: MiTiVPN
+  tls: true
+  sni: ssl.fastly.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+    headers:
+      Host: mitivpn---ss--s---mitivpn-1.global.ssl.fastly.net
+- name: SubFree-PH-09
+  type: vless
+  server: 46.29.255.123
+  port: 59539
+  uuid: 30572b57-f5ab-4eb8-82d4-a24d399b99f6
+  sni: cloudflare-dns.com
+- name: SubFree-TR-01
+  type: vless
+  server: 153.56.229.218
+  port: 443
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+  sni: 71b840t.de7.h1clayd.click
+- name: SubFree-SG-03
+  type: vless
+  server: 194.233.67.103
+  port: 2053
+  uuid: 100cfbe2-afd5-40cf-84df-063b010ee759
+  sni: www.apple.com
+- name: SubFree-SG-04
+  type: vless
+  server: 206.206.76.75
+  port: 443
+  uuid: 32cf52f4-b8d2-4ed5-a37c-0d0a8e743309
+  sni: www.cloudflare.com
+- name: SubFree-SG-05
+  type: vless
+  server: 194.233.67.103
+  port: 2053
+  uuid: 100cfbe2-afd5-40cf-84df-063b010ee759
+  sni: www.apple.com
+- name: SubFree-SG-06
+  type: vless
+  server: 134.185.81.5
+  port: 47881
+  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
+  sni: www.tesla.com
+- name: SubFree-SG-07
+  type: vless
+  server: 134.185.81.5
+  port: 47881
+  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
+  sni: www.tesla.com
+- name: SubFree-SG-08
+  type: vless
+  server: 147.93.173.45
+  port: 10444
+  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  sni: video.yandex.ru
+- name: SubFree-RU-26
+  type: vless
+  server: 80.66.78.227
+  port: 443
+  uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
+  sni: cdn-se.alohaapp.uk
 - name: SubFree-SG-09
+  type: vless
+  server: 3.0.111.82
+  port: 12972
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
+- name: SubFree-SG-10
   type: vless
   server: 103.172.116.191
   port: 10203
   uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
   sni: www.apple.com
-- name: SubFree-RU-28
-  type: vless
-  server: 165.231.157.126
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  sni: api-6b04608f.adhil.uk
-- name: SubFree-SG-10
-  type: vless
-  server: 139.180.215.25
-  port: 443
-  uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 - name: SubFree-SG-11
   type: vless
-  server: 172.104.48.194
-  port: 443
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
+  server: 134.185.81.5
+  port: 47881
+  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
   tls: true
-  sni: itunes.apple.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
+  sni: www.tesla.com
 - name: SubFree-SG-12
   type: vless
   server: 172.104.186.185
@@ -2505,6 +2374,12 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
+- name: SubFree-HK-12
+  type: vless
+  server: 116.213.43.43
+  port: 11106
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  sni: www.apple.com
 - name: SubFree-SG-13
   type: vless
   server: 134.185.81.5
@@ -2513,66 +2388,132 @@ proxies:
   sni: www.tesla.com
 - name: SubFree-SG-14
   type: vless
-  server: 134.185.81.5
-  port: 47881
-  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
-  sni: www.tesla.com
-- name: SubFree-SG-15
-  type: vless
   server: 162.128.71.118
   port: 443
   uuid: 690ad3be-991b-4a2c-b351-42dd06789d03
   sni: www.bing.com
-- name: SubFree-SG-16
+- name: SubFree-SG-15
   type: vless
   server: 3.0.111.82
   port: 10574
   uuid: 814bd064-544d-4255-a070-5705c03f6da9
   sni: www.apple.com
-- name: SubFree-SG-17
-  type: vless
-  server: 3.0.111.82
-  port: 12972
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-SG-18
+- name: SubFree-SG-16
   type: vless
   server: 3.0.111.82
   port: 17623
   uuid: 814bd064-544d-4255-a070-5705c03f6da9
   sni: www.apple.com
+- name: SubFree-SG-17
+  type: vless
+  server: 140.245.120.16
+  port: 443
+  uuid: 92d67828-4c56-4795-af5a-f387651380dc
+  tls: true
+  sni: trackydev.site
+  network: ws
+  ws-opts:
+    headers:
+      Host: trackydev.site
+- name: SubFree-SG-18
+  type: vless
+  server: 139.162.27.96
+  port: 2096
+  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
+  tls: true
+  sni: free-server.techsonic.dev
+  network: ws
+  ws-opts:
+    path: /free-server.techsonic.dev
+    headers:
+      Host: free-server.techsonic.dev
 - name: SubFree-SG-19
+  type: vless
+  server: 3.0.111.82
+  port: 17623
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
+- name: SubFree-GB-47
+  type: vless
+  server: 161.97.160.224
+  port: 443
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  sni: passport.yandex.ru
+- name: SubFree-SG-20
+  type: vless
+  server: 139.162.27.96
+  port: 2096
+  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
+  tls: true
+  sni: free-server.techsonic.dev
+  network: ws
+  ws-opts:
+    path: /free-server.techsonic.devfp=chrome
+    headers:
+      Host: free-server.techsonic.dev
+- name: SubFree-SG-21
+  type: vless
+  server: 172.104.48.194
+  port: 443
+  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
+  tls: true
+  sni: itunes.apple.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: SubFree-SG-22
   type: vless
   server: 3.0.111.82
   port: 12972
   uuid: 814bd064-544d-4255-a070-5705c03f6da9
   sni: www.apple.com
-- name: SubFree-RU-29
+- name: SubFree-HK-13
   type: vless
-  server: 165.231.157.126
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  sni: api-6b04608f.adhil.uk
-- name: SubFree-RU-30
+  server: 116.213.43.43
+  port: 11106
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  sni: www.apple.com
+- name: SubFree-RU-27
   type: vless
-  server: 165.231.157.126
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  sni: api-6b04608f.adhil.uk
-- name: SubFree-SG-20
-  type: vless
-  server: 139.180.215.25
+  server: 80.66.78.227
   port: 443
-  uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
-  sni: itunes.apple.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: SubFree-SG-21
+  uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
+  sni: cdn-se.alohaapp.uk
+- name: SubFree-RU-28
+  type: vless
+  server: 80.66.78.227
+  port: 443
+  uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
+  sni: cdn-se.alohaapp.uk
+- name: SubFree-SG-23
+  type: vless
+  server: 3.0.111.82
+  port: 12972
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  sni: www.apple.com
+- name: SubFree-SG-24
+  type: vless
+  server: 139.162.27.96
+  port: 443
+  uuid: f1178fbe-1420-4eef-b087-4f33b32b4a19
+  tls: true
+  sni: aka.ms
+- name: SubFree-SG-25
+  type: vless
+  server: 47.84.226.221
+  port: 443
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  sni: www.samsung.com
+- name: SubFree-MY-01
+  type: vless
+  server: 47.250.139.22
+  port: 443
+  uuid: adb16f46-ebc3-4f72-ba20-f8872dec43a9
+  sni: www.cloudflare.com
+- name: SubFree-SG-26
   type: vless
   server: 172.104.48.194
   port: 443
@@ -2583,31 +2524,74 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: SubFree-SG-22
+- name: SubFree-RU-29
   type: vless
-  server: 134.185.81.5
-  port: 47881
-  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
-  sni: www.tesla.com
-- name: SubFree-SG-23
-  type: vless
-  server: 3.0.111.82
-  port: 12972
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-SG-24
-  type: vless
-  server: 3.0.111.82
-  port: 17623
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  sni: www.apple.com
-- name: SubFree-TR-02
-  type: vless
-  server: 185.227.137.69
+  server: 188.225.34.128
   port: 443
-  uuid: ebd0fa91-8d2e-4144-9e1b-28ef324c19ad
-  sni: www.digiturunc.com
+  uuid: b9ae9395-c3e4-4212-86b8-d27a92f214dd
+  tls: true
+  sni: edge-de5.mystatic-cdn.ru
+- name: SubFree-RU-30
+  type: vless
+  server: 165.231.157.126
+  port: 8443
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+  tls: true
+  sni: api-6b04608f.adhil.uk
 - name: SubFree-RU-31
+  type: vless
+  server: 165.231.157.126
+  port: 8443
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+  tls: true
+  sni: api-6b04608f.adhil.uk
+- name: SubFree-RU-32
+  type: vless
+  server: 165.231.157.126
+  port: 8443
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+  tls: true
+  sni: api-6b04608f.adhil.uk
+- name: SubFree-RU-33
+  type: vless
+  server: 165.231.157.126
+  port: 8443
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+  tls: true
+  sni: api-6b04608f.adhil.uk
+- name: SubFree-PH-10
+  type: vless
+  server: 196.198.111.173
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  sni: usr-6b09ce88-api-v3.alcors.net
+- name: SubFree-MY-02
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+- name: SubFree-RU-34
+  type: vless
+  server: 193.233.199.233
+  port: 8443
+  uuid: aefad5ba-0f2f-4ff9-bbb6-33c3c954efce
+  sni: gateway.icloud.com
+- name: SubFree-RU-35
+  type: vless
+  server: 165.231.157.126
+  port: 8443
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+  tls: true
+  sni: api-6b04608f.adhil.uk
+- name: SubFree-RU-36
+  type: vless
+  server: 165.231.157.126
+  port: 8443
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+  tls: true
+  sni: api-6b04608f.adhil.uk
+- name: SubFree-RU-37
   type: vless
   server: 5.23.53.44
   port: 443
@@ -2617,150 +2601,71 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: SubFree-RU-32
+- name: SubFree-RU-38
   type: vless
-  server: 157.22.240.50
+  server: 82.202.182.32
+  port: 5269
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  sni: max.ru
+- name: SubFree-RU-39
+  type: vless
+  server: 188.225.74.36
   port: 443
-  uuid: iCaYLyqSFgn5Nt
-  sni: www.ovhcloud.com
-- name: SubFree-RU-33
+  uuid: 59053de5-a704-4cd5-b595-4298745f1fe4
+  tls: true
+  sni: kk-22542220.testkknegr.online
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vlgrpc
+- name: SubFree-RU-40
+  type: vless
+  server: 136.148.83.132
+  port: 8443
+  uuid: ab53f3b6-7962-4bc1-90f6-8420767b22a8
+  sni: cdn-us.cahmes.space
+- name: SubFree-GB-48
+  type: vless
+  server: 138.124.125.193
+  port: 10444
+  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  sni: ads.x5.ru
+- name: SubFree-RU-41
   type: vless
   server: 82.202.182.12
   port: 5269
   uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
   sni: max.ru
-- name: SubFree-RU-34
+- name: SubFree-TR-02
+  type: vless
+  server: 185.227.137.69
+  port: 443
+  uuid: 450b6c85-bd42-45da-abcd-f76e1376e6a4
+  sni: www.digiturunc.com
+- name: SubFree-RU-42
   type: vless
   server: 82.202.183.11
   port: 443
   uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
   sni: smart-api02.burevestnik.io
-- name: SubFree-SG-25
+- name: SubFree-GB-49
   type: vless
-  server: 5.34.177.164
-  port: 443
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  sni: gateway.icloud.com
-- name: SubFree-RU-35
+  server: 138.124.125.193
+  port: 10444
+  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  sni: ads.x5.ru
+- name: SubFree-VN-01
   type: vless
-  server: 136.148.83.132
-  port: 8443
-  uuid: ab53f3b6-7962-4bc1-90f6-8420767b22a8
-  sni: cdn-us.cahmes.space
-- name: SubFree-SG-26
-  type: vless
-  server: 134.185.81.5
-  port: 47881
-  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
-  tls: true
-  sni: www.tesla.com
-- name: SubFree-MY-01
-  type: vless
-  server: 47.250.139.22
-  port: 443
-  uuid: adb16f46-ebc3-4f72-ba20-f8872dec43a9
+  server: 103.162.14.250
+  port: 25272
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
   sni: www.cloudflare.com
-- name: SubFree-RU-36
-  type: vless
-  server: 78.159.250.83
-  port: 443
-  uuid: f656c4b9-54dc-44cc-a142-e242ce687e56
-  tls: true
-  sni: dualarrow.net
-- name: SubFree-PH-04
-  type: vless
-  server: 179.253.80.175
-  port: 4443
-  uuid: a35c508f-4d5d-4531-842e-6e9d43c762c0
-  tls: true
-  sni: swo2.nexfile.net
-- name: SubFree-SG-27
-  type: vless
-  server: 5.34.177.164
-  port: 443
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  sni: gateway.icloud.com
-- name: SubFree-RU-37
-  type: vless
-  server: 81.94.148.30
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  sni: m6.richhoodfoc.com
-- name: SubFree-RU-38
-  type: vless
-  server: 78.159.250.83
-  port: 443
-  uuid: f656c4b9-54dc-44cc-a142-e242ce687e56
-  tls: true
-  sni: dualarrow.net
-- name: SubFree-RU-39
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  sni: aszbk-ru-78dc.my-fade.cloud
-- name: SubFree-HK-07
-  type: vless
-  server: 31.58.191.93
-  port: 443
-  uuid: ad295072-0049-4981-a9aa-6314c43e87e5
-  sni: n4.fernstatic.com
-- name: SubFree-RU-40
-  type: vless
-  server: 188.225.79.44
-  port: 443
-  uuid: adc11f30-e4cb-4985-bf5e-f9ded69c019f
-  sni: eh.vk.ru
-- name: SubFree-RU-41
-  type: vless
-  server: 188.225.35.83
-  port: 443
-  uuid: f7331345-aac5-4e81-b8ac-8b8aa3ee2068
-  sni: pinemetrics.net
-- name: SubFree-JP-45
-  type: vless
-  server: 103.213.249.5
-  port: 8443
-  uuid: ab53f3b6-7962-4bc1-90f6-8420767b22a8
-  sni: cdn-us.cahmes.space
-- name: SubFree-RU-42
-  type: vless
-  server: 188.225.35.83
-  port: 443
-  uuid: f7331345-aac5-4e81-b8ac-8b8aa3ee2068
-  sni: pinemetrics.net
 - name: SubFree-RU-43
   type: vless
-  server: 136.148.83.70
+  server: 185.233.187.169
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  sni: aszbk-ru-78dc.my-fade.cloud
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  sni: rumicro253.grizpliz.am
 - name: SubFree-RU-44
-  type: vless
-  server: 82.202.182.32
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  tls: true
-  sni: max.ru
-- name: SubFree-RU-45
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  sni: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /fp=edge
-- name: SubFree-RU-46
-  type: vless
-  server: 82.202.182.32
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  sni: max.ru
-- name: SubFree-RU-47
   type: vless
   server: 5.23.53.44
   port: 443
@@ -2770,43 +2675,57 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: SubFree-RU-48
+- name: SubFree-VN-02
+  type: vless
+  server: 150.95.109.109
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+- name: SubFree-HK-14
+  type: vless
+  server: 103.143.81.178
+  port: 443
+  uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+  tls: true
+  sni: shuma.ccwu.cc
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: shuma.ccwu.cc
+- name: SubFree-RU-45
+  type: vless
+  server: 82.202.182.32
+  port: 5269
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  sni: max.ru
+- name: SubFree-TR-03
+  type: trojan
+  server: 193.124.46.65
+  port: 443
+  password: 8bS8vVC5CQ2GsckhMh8IT1jv
+  tls: true
+  sni: 193.124.46.65
+- name: SubFree-TR-04
+  type: vless
+  server: 87.120.106.21
+  port: 443
+  uuid: 0d395568-76c1-4264-aa88-4b9d0bfacc25
+  sni: game.worldoftanks.com
+- name: SubFree-RU-46
+  type: vless
+  server: 188.225.32.216
+  port: 443
+  uuid: 7ab59dc2-0309-44b8-80aa-e4de704d8ead
+  sni: g11r.andy-link.com
+- name: SubFree-RU-47
   type: vless
   server: 95.129.234.113
   port: 8443
   uuid: 88281d02-b387-4fe3-918e-26ed331e6d08
   tls: true
-  sni: tansy-wharf.cdn.cachefleet.com
-- name: SubFree-RU-49
-  type: vless
-  server: 136.148.83.132
-  port: 8443
-  uuid: ab53f3b6-7962-4bc1-90f6-8420767b22a8
-  sni: cdn-us.cahmes.space
-- name: SubFree-RU-50
-  type: vless
-  server: 95.129.234.108
-  port: 8443
-  uuid: b229d38c-35ec-4a0b-9c86-8fceba243d6c
-  tls: true
-  sni: hazel-beacon.cdn.cachefleet.com
-- name: SubFree-GB-48
-  type: vless
-  server: 140.225.209.152
-  port: 2083
-  uuid: 00947839-40de-4e3f-a6e5-0570c16b4bce
-  tls: true
-  sni: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: SubFree-TR-03
-  type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 626c164d-f1d9-4f93-82e6-f4bfd7658a83
-  sni: www.digiturunc.com
-- name: SubFree-TR-04
+  sni: sorrel-gate.cdn.cachefleet.com
+- name: SubFree-TR-05
   type: vless
   server: 130.94.1.177
   port: 443
@@ -2817,100 +2736,33 @@ proxies:
   ws-opts:
     headers:
       Host: www.nihaoyun.top
-- name: SubFree-VN-01
+- name: SubFree-RU-48
   type: vless
-  server: 103.162.14.250
-  port: 25272
-  uuid: f592a058-bfb6-447e-b849-fd169b65b301
-  sni: www.cloudflare.com
-- name: SubFree-GB-49
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  server: 95.129.234.108
+  port: 8443
+  uuid: b229d38c-35ec-4a0b-9c86-8fceba243d6c
   tls: true
-  sni: aszbk-ru-78dc.my-fade.cloud
-- name: SubFree-HK-08
+  sni: hazel-beacon.cdn.cachefleet.com
+- name: SubFree-RU-49
   type: vless
-  server: 31.58.191.93
+  server: 82.202.182.32
+  port: 5269
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  tls: true
+  sni: max.ru
+- name: SubFree-SG-27
+  type: hysteria2
+  server: 56.10.145.63
   port: 443
-  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-  sni: n4.fernstatic.com
-- name: SubFree-TR-05
-  type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 232b90ca-1111-4b42-9544-07be1c12d9bb
-  sni: www.digiturunc.com
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
 - name: SubFree-TR-06
   type: vless
-  server: 147.45.66.200
-  port: 443
-  uuid: 7c768ae5-33eb-4460-b901-cffa40948c5f
-  sni: tr.luna-nodes.com
-- name: SubFree-TR-07
-  type: vless
   server: 185.227.137.69
   port: 443
-  uuid: c2505cc0-a451-49a2-94df-6eaaf0217b0b
-  sni: www.digiturunc.com
-- name: SubFree-GB-50
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  sni: wccfu-ru-79dc.my-fade.cloud
-- name: SubFree-TR-08
-  type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 8b5f947d-a567-4e86-a08e-39b7a3de7f2b
+  uuid: 011d2d7b-621c-4640-ac85-4bbe626d8db0
   sni: www.digiturunc.com
 - name: SubFree-SG-28
-  type: vless
-  server: 5.34.177.164
-  port: 443
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  tls: true
-  sni: gateway.icloud.com
-- name: SubFree-TR-09
-  type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 450b6c85-bd42-45da-abcd-f76e1376e6a4
-  sni: www.digiturunc.com
-- name: SubFree-HK-09
-  type: vless
-  server: 27.0.232.36
-  port: 443
-  uuid: 454431fc-71e2-42b1-b375-5b55dd06666a
-  sni: hk.monkora.org
-- name: SubFree-TR-10
-  type: vless
-  server: 87.120.106.95
-  port: 443
-  uuid: 6ae5e517-c618-4ff6-9d71-8b717507221a
-  sni: lockheart.info
-- name: SubFree-TR-11
-  type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 4d8a04a5-908d-4c5e-8cc9-a545e7378c4a
-  sni: www.digiturunc.com
-- name: SubFree-MY-02
-  type: trojan
-  server: 47.250.84.25
-  port: 443
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-- name: SubFree-TR-12
-  type: trojan
-  server: 193.124.46.65
-  port: 443
-  password: 8bS8vVC5CQ2GsckhMh8IT1jv
-  tls: true
-  sni: 193.124.46.65
-- name: SubFree-SG-29
   type: vless
   server: 43.174.247.63
   port: 443
@@ -2922,18 +2774,177 @@ proxies:
     path: /51544/ws
     headers:
       Host: ded1ws.samcdn.shop
-- name: SubFree-VN-02
+- name: SubFree-TR-07
   type: vless
-  server: 221.133.21.135
-  port: 8444
-  uuid: 2144e802-a64f-4261-af53-41309fee1d99
+  server: 185.227.137.69
+  port: 443
+  uuid: 232b90ca-1111-4b42-9544-07be1c12d9bb
+  sni: www.digiturunc.com
+- name: SubFree-TR-08
+  type: vless
+  server: 87.120.106.21
+  port: 443
+  uuid: 6247b9f1-ca26-45fa-bdf4-00533e5c2632
+  sni: eslfast.com
+- name: SubFree-TR-09
+  type: vless
+  server: 87.120.106.95
+  port: 443
+  uuid: 6ae5e517-c618-4ff6-9d71-8b717507221a
+  sni: lockheart.info
+- name: SubFree-RU-50
+  type: vless
+  server: 95.129.234.113
+  port: 8443
+  uuid: 88281d02-b387-4fe3-918e-26ed331e6d08
   tls: true
-  sni: www.bing.com
+  sni: tansy-wharf.cdn.cachefleet.com
+- name: SubFree-TR-10
+  type: vless
+  server: 185.227.137.69
+  port: 443
+  uuid: 084f73fd-4a2f-4d76-a26a-a51d738f35d6
+  sni: www.digiturunc.com
+- name: SubFree-TR-12
+  type: vless
+  server: 188.132.174.62
+  port: 443
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
   network: ws
   ws-opts:
-    path: /tk
+    path: /
     headers:
-      Host: 221.133.21.135
+      Host: 188.132.174.62
+- name: SubFree-TR-13
+  type: vless
+  server: 185.227.137.69
+  port: 443
+  uuid: ebd0fa91-8d2e-4144-9e1b-28ef324c19ad
+  sni: www.digiturunc.com
+- name: SubFree-TR-14
+  type: vless
+  server: 188.132.174.14
+  port: 24
+  uuid: 7d5cdbb1-9632-483a-9b50-27932cfa9390
+- name: SubFree-TR-15
+  type: vless
+  server: 185.227.137.69
+  port: 443
+  uuid: 8b5f947d-a567-4e86-a08e-39b7a3de7f2b
+  sni: www.digiturunc.com
+- name: SubFree-SG-29
+  type: vless
+  server: 5.34.177.164
+  port: 443
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  sni: gateway.icloud.com
+- name: SubFree-TR-16
+  type: vless
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
+- name: SubFree-TR-17
+  type: vless
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
+- name: SubFree-TR-18
+  type: vless
+  server: 188.132.174.62
+  port: 443
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 188.132.174.62
+- name: SubFree-TR-19
+  type: vless
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
+- name: SubFree-TR-20
+  type: vless
+  server: 185.227.137.69
+  port: 443
+  uuid: c2505cc0-a451-49a2-94df-6eaaf0217b0b
+  sni: www.digiturunc.com
+- name: SubFree-SG-30
+  type: vless
+  server: 5.34.177.164
+  port: 443
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  sni: gateway.icloud.com
+- name: SubFree-SG-31
+  type: vless
+  server: 5.34.177.164
+  port: 443
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  tls: true
+  sni: gateway.icloud.com
+- name: SubFree-TR-21
+  type: vless
+  server: 185.227.137.69
+  port: 443
+  uuid: 626c164d-f1d9-4f93-82e6-f4bfd7658a83
+  sni: www.digiturunc.com
+- name: SubFree-TR-22
+  type: vless
+  server: 147.45.66.200
+  port: 443
+  uuid: 7c768ae5-33eb-4460-b901-cffa40948c5f
+  sni: tr.luna-nodes.com
+- name: SubFree-HK-15
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  uuid: ad295072-0049-4981-a9aa-6314c43e87e5
+  sni: n4.fernstatic.com
+- name: SubFree-TR-23
+  type: vless
+  server: 147.45.66.208
+  port: 43000
+  uuid: 01e61db7-9e0b-4431-a995-a5288a01b951
+  sni: 147.45.66.208
+- name: SubFree-HK-16
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
+  sni: n4.fernstatic.com
+- name: SubFree-SG-32
+  type: vless
+  server: 119.161.102.60
+  port: 12967
+  uuid: e47553d4-384b-426c-8294-0e658ad388eb
+  sni: www.microsoft.com
+- name: SubFree-GB-50
+  type: vless
+  server: 132.243.163.125
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  sni: 4935e4t.de25.h1clayd.click
+- name: SubFree-HK-17
+  type: vless
+  server: 27.0.232.36
+  port: 443
+  uuid: 454431fc-71e2-42b1-b375-5b55dd06666a
+  sni: hk.monkora.org
+- name: SubFree-TR-24
+  type: vless
+  server: 185.227.137.69
+  port: 443
+  uuid: 4d8a04a5-908d-4c5e-8cc9-a545e7378c4a
+  sni: www.digiturunc.com
 - name: SubFree-VN-03
   type: vless
   server: 221.133.21.135
@@ -2955,38 +2966,15 @@ proxies:
   sni: www.bing.com
   network: ws
   ws-opts:
-    path: /tk
+    path: /tkfp=chrome
     headers:
       Host: 221.133.21.135
-- name: SubFree-SG-30
+- name: SubFree-SG-33
   type: vless
-  server: 147.93.173.45
-  port: 10444
-  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
-  sni: video.yandex.ru
-- name: SubFree-JP-46
-  type: vless
-  server: 185.112.56.83
-  port: 8443
-  uuid: 019832a7-9376-445a-ba66-76ee9df0685d
-- name: SubFree-TR-13
-  type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 011d2d7b-621c-4640-ac85-4bbe626d8db0
-  sni: www.digiturunc.com
-- name: SubFree-TR-14
-  type: vless
-  server: 87.120.106.21
-  port: 443
-  uuid: 0d395568-76c1-4264-aa88-4b9d0bfacc25
-  sni: game.worldoftanks.com
-- name: SubFree-TR-15
-  type: vless
-  server: 147.45.66.208
-  port: 43000
-  uuid: 01e61db7-9e0b-4431-a995-a5288a01b951
-  sni: 147.45.66.208
+  server: 119.161.102.60
+  port: 12965
+  uuid: e47553d4-384b-426c-8294-0e658ad388eb
+  sni: www.microsoft.com
 - name: SubFree-VN-05
   type: vless
   server: 221.133.21.135
@@ -2996,29 +2984,22 @@ proxies:
   sni: www.bing.com
   network: ws
   ws-opts:
-    path: /tkfp=chrome
+    path: /tk
     headers:
       Host: 221.133.21.135
-- name: SubFree-TR-16
+- name: SubFree-VN-06
   type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 084f73fd-4a2f-4d76-a26a-a51d738f35d6
-  sni: www.digiturunc.com
-- name: SubFree-SG-31
-  type: vless
-  server: 147.93.173.45
-  port: 10444
-  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  server: 221.133.21.135
+  port: 8444
+  uuid: 2144e802-a64f-4261-af53-41309fee1d99
   tls: true
-  sni: video.yandex.ru
-- name: SubFree-TR-17
-  type: vless
-  server: 37.221.76.117
-  port: 2088
-  uuid: 74821d64-581c-4461-b92d-d61827ab7452
-  sni: www.apple.com
-- name: SubFree-JP-47
+  sni: www.bing.com
+  network: ws
+  ws-opts:
+    path: /tk
+    headers:
+      Host: 221.133.21.135
+- name: SubFree-JP-32
   type: vless
   server: 213.183.41.31
   port: 8463
@@ -3028,12 +3009,29 @@ proxies:
   network: ws
   ws-opts:
     path: /wsfp=firefox
-- name: SubFree-TR-18
-  type: vless
-  server: tr.subscriptionservice.ir
-  port: 8443
-  uuid: 00c93313-37e9-4d96-8ab6-b4294170ef06
-- name: SubFree-TR-19
+- name: SubFree-HK-18
+  type: trojan
+  server: sclass-c1.catcat321.com
+  port: 20086
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  tls: true
+  sni: hk.catxstar.com
+- name: SubFree-HK-19
+  type: trojan
+  server: sclass-00.catcat321.com
+  port: 20123
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  sni: hk.catxstar.com
+- name: SubFree-TR-25
+  type: trojan
+  server: gote.thugiping.com
+  port: 443
+  password: 98e4171c-15a5-4c6b-89c8-f19a4442651a
+  tls: true
+  sni: gote.thugiping.com
+  network: ws
+  ws-opts: {}
+- name: SubFree-TR-26
   type: trojan
   server: thugicd.thugiping.com
   port: 443
@@ -3042,7 +3040,21 @@ proxies:
   sni: thugiping.thugiping.com
   network: ws
   ws-opts: {}
-- name: SubFree-SG-32
+- name: SubFree-JP-33
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20200
+  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+- name: SubFree-JP-34
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20072
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  sni: sg.catxstar.com
+  skip-cert-verify: true
+- name: SubFree-SG-34
   type: vless
   server: unboundwave.up.railway.app
   port: 443
@@ -3054,7 +3066,7 @@ proxies:
     path: /cdn/41f2a0ad-96ea-42cc-8c06-c54539de609e?ed=2560
     headers:
       Host: unboundwave.up.railway.app
-- name: SubFree-SG-33
+- name: SubFree-SG-35
   type: vless
   server: node-production-3964e08e.up.railway.app
   port: 443
@@ -3066,80 +3078,33 @@ proxies:
     path: /ws/7f3c9a2e5b8d41c6
     headers:
       Host: node-production-3964e08e.up.railway.app
-- name: SubFree-TR-20
+- name: SubFree-SG-36
   type: vless
-  server: 185.71.216.95
-  port: 2093
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
-  sni: www.apple.com
-- name: SubFree-TR-21
-  type: vless
-  server: tr.subscriptionservice.ir
-  port: 8443
-  uuid: 3ad87db3-043f-41dd-9a9f-c5550448ff55
-- name: SubFree-TR-22
-  type: vless
-  server: laptop.samesung.tr
-  port: 27930
-  uuid: 3f2a9ca3-38d8-4c1f-b21d-8ea7ed17258d
-  sni: www.zavqeron.ir
-- name: SubFree-TR-23
-  type: vless
-  server: v1.nimbaha13.ir
-  port: 8880
-  uuid: 1c942ed7-fef9-45c6-9873-91f93075185d
-  network: ws
-  ws-opts:
-    path: /dcfrtt
-    headers:
-      Host: v1.nimbaha13.ir
-- name: SubFree-TR-24
-  type: vless
-  server: turkey-ip1.mmdaqaorg.xyz
-  port: 50738
-  uuid: 56665684-5ac0-4ba9-9d49-8b258fb57974
-  tls: true
-  sni: turkey-ip1.mmdaqaorg.xyz
-- name: SubFree-TR-25
-  type: vless
-  server: opdhly.salamatradio.net
+  server: configfori.up.railway.app
   port: 443
-  uuid: 6e147eaa-1e20-4c82-9f45-1eb7c0a596ad
-  sni: addons.mozilla.org
-- name: SubFree-TR-26
-  type: vless
-  server: opdhly.salamatradio.net
-  port: 443
-  uuid: 655f2d23-8deb-4108-8ef5-d9a3be36a755
-  sni: addons.mozilla.org
-- name: SubFree-TR-27
-  type: vless
-  server: leviko-tr3795.shopingggg.ir
-  port: 50738
-  uuid: 56665684-5ac0-4ba9-9d49-8b258fb57974
+  uuid: 47d25a89-1535-40d4-b2ac-cb443d95b227
   tls: true
-  sni: turkey-ip1.mmdaqaorg.xyz
-- name: SubFree-TR-28
+  sni: configfori.up.railway.app
+- name: SubFree-SG-37
   type: vless
-  server: turkey.nyanners.ir
-  port: 2032
-  uuid: 555bd59a-07db-4f19-868a-6f514d06947f
+  server: configfori.up.railway.app
+  port: 443
+  uuid: 47d25a89-1535-40d4-b2ac-cb443d95b227
+  tls: true
+  sni: configfori.up.railway.app
   network: ws
   ws-opts:
-    path: /audio
+    path: /Telegram1:@Configfori
     headers:
-      Host: turkey.nyanners.ir
-- name: SubFree-TR-29
+      Host: configfori.up.railway.app
+- name: SubFree-SG-38
   type: vless
-  server: v2new.nimbaha9.ir
-  port: 8080
-  uuid: 308230a0-0097-4158-98d7-8f09bf339d60
-  network: ws
-  ws-opts:
-    path: /XDS45
-    headers:
-      Host: v2new.nimbaha9.ir
-- name: SubFree-KR-11
+  server: configfori.up.railway.app
+  port: 443
+  uuid: 47d25a89-1535-40d4-b2ac-cb443d95b227
+  tls: true
+  sni: configfori.up.railway.app
+- name: SubFree-KR-19
   type: vless
   server: krd.80782636.xyz
   port: 443
@@ -3151,7 +3116,304 @@ proxies:
     path: /kw7x2mq9fp=chrome
     headers:
       Host: krd.80782636.xyz
-- name: SubFree-SG-34
+- name: SubFree-SG-39
+  type: vless
+  server: multipanel-production-9f1b.up.railway.app
+  port: 443
+  uuid: 49f13590-b41f-900c-29a9-1dbc678af510
+  tls: true
+  sni: multipanel-production-9f1b.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/49f13590-b41f-900c-29a9-1dbc678af510
+    headers:
+      Host: multipanel-production-9f1b.up.railway.app
+- name: SubFree-TR-27
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 00c93313-37e9-4d96-8ab6-b4294170ef06
+- name: SubFree-SG-40
+  type: vless
+  server: multipanel-production-f5dd.up.railway.app
+  port: 443
+  uuid: 55d6db91-67eb-4772-b632-a743b1744767
+  tls: true
+  sni: multipanel-production-f5dd.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/55d6db91-67eb-4772-b632-a743b1744767
+    headers:
+      Host: multipanel-production-f5dd.up.railway.app
+- name: SubFree-JP-35
+  type: vless
+  server: jp-ak.astralweb.tech
+  port: 443
+  uuid: 5dc56757-458e-4df2-9e71-2a14ce47e8af
+  sni: jp-ak.astralweb.tech
+- name: SubFree-HK-20
+  type: vless
+  server: 156.226.168.221
+  port: 35193
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  tls: true
+  sni: www.apple.com
+- name: SubFree-TR-28
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 0931e682-88d2-4eaf-de9e-b9b9768fd178
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: SubFree-TR-29
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 4dafabda-33e9-4535-e1c4-fafc98cb0553
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: SubFree-SG-41
+  type: vless
+  server: multipanel-production-f5dd.up.railway.app
+  port: 443
+  uuid: f2a9068a-ee81-3e89-c443-7bf86f32be6d
+  tls: true
+  sni: multipanel-production-f5dd.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/f2a9068a-ee81-3e89-c443-7bf86f32be6d
+    headers:
+      Host: multipanel-production-f5dd.up.railway.app
+- name: SubFree-PH-11
+  type: vless
+  server: mail1.besttotaldns.com
+  port: 443
+  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
+  tls: true
+  sni: mail1.besttotaldns.com
+- name: SubFree-SG-42
+  type: vless
+  server: soskeynets-production.up.railway.app
+  port: 443
+  uuid: f25ee01c-7901-4fec-a582-699132749f14
+  tls: true
+  sni: grovestreetpanellll2-production.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/f25ee01c-7901-4fec-a582-699132749f14?ed=2048
+    headers:
+      Host: grovestreetpanellll2-production.up.railway.app
+- name: SubFree-SG-43
+  type: vless
+  server: soskeynets-vpn-production-98dc.up.railway.app
+  port: 443
+  uuid: 2072d835-f8f2-c8e4-c2be-905ab3b936c3
+  tls: true
+  sni: line-vpn-production-98dc.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/2072d835-f8f2-c8e4-c2be-905ab3b936c3
+    headers:
+      Host: line-vpn-production-98dc.up.railway.app
+- name: SubFree-HK-21
+  type: vless
+  server: kuruish.org
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  sni: kuruish.org
+- name: SubFree-TR-30
+  type: vless
+  server: leviko-tr3795.shopingggg.ir
+  port: 50738
+  uuid: 56665684-5ac0-4ba9-9d49-8b258fb57974
+  tls: true
+  sni: turkey-ip1.mmdaqaorg.xyz
+- name: SubFree-TR-31
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 530438dc-c61d-4fba-a532-3a32e30a091a
+- name: SubFree-SG-44
+  type: vless
+  server: multipanel-production-9f1b.up.railway.app
+  port: 443
+  uuid: 822742fa-c732-53fe-46ce-0866edb4e30c
+  tls: true
+  sni: multipanel-production-9f1b.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/822742fa-c732-53fe-46ce-0866edb4e30c
+    headers:
+      Host: multipanel-production-9f1b.up.railway.app
+- name: SubFree-PH-12
+  type: vless
+  server: leviko-se7128.shopingggg.ir
+  port: 4443
+  uuid: a35c508f-4d5d-4531-842e-6e9d43c762c0
+  tls: true
+  sni: swo2.nexfile.net
+- name: SubFree-SG-45
+  type: vless
+  server: multipanel-production-f5dd.up.railway.app
+  port: 443
+  uuid: 644ef1dd-6fa5-678a-f92e-b749ede69529
+  tls: true
+  sni: multipanel-production-f5dd.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/644ef1dd-6fa5-678a-f92e-b749ede69529
+    headers:
+      Host: multipanel-production-f5dd.up.railway.app
+- name: SubFree-PH-13
+  type: vless
+  server: hw7.jirjirakirani.com
+  port: 993
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  tls: true
+  sni: hw7.jirjirakirani.com.
+  network: ws
+  ws-opts:
+    path: /
+- name: SubFree-TR-32
+  type: vless
+  server: v2new.nimbaha9.ir
+  port: 8080
+  uuid: f279c19a-b324-40cf-af57-049f9b1b68f2
+  network: ws
+  ws-opts:
+    path: /XDS45
+    headers:
+      Host: v2new.nimbaha9.ir
+- name: SubFree-PH-14
+  type: vless
+  server: hw7.jirjirakirani.com
+  port: 993
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  tls: true
+  sni: hw7.jirjirakirani.com.
+  network: ws
+  ws-opts:
+    path: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+- name: SubFree-SG-46
+  type: vless
+  server: multipanel-production-f5dd.up.railway.app
+  port: 443
+  uuid: 24ea8ecb-83ee-d74c-60f0-6ba19b174bd9
+  tls: true
+  sni: multipanel-production-f5dd.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/24ea8ecb-83ee-d74c-60f0-6ba19b174bd9
+    headers:
+      Host: multipanel-production-f5dd.up.railway.app
+- name: SubFree-TR-33
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 443c067c-3548-49bc-3a6e-85a524923553
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: SubFree-TR-34
+  type: vless
+  server: trn14.mobileemdad.top
+  port: 443
+  uuid: 16097118-9bef-42be-960c-dcd94f8a5826
+  sni: delivery.mp.microsoft.com
+- name: SubFree-TR-35
+  type: vless
+  server: fr-free.fastestrelay.com
+  port: 443
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  network: ws
+  ws-opts:
+    path: /700gvl?ed
+    headers:
+      Host: fr-free.fastestrelay.com
+- name: SubFree-TR-36
+  type: vless
+  server: fr-free.fastestrelay.com
+  port: 443
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+- name: SubFree-TR-37
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 18395b36-b4da-4665-9a39-b6ccd31bb669
+- name: SubFree-SG-47
+  type: vless
+  server: multipanel-production-c923.up.railway.app
+  port: 443
+  uuid: 2875a288-7529-e166-3946-b30bfd0a54f9
+  tls: true
+  sni: multipanel-production-c923.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/2875a288-7529-e166-3946-b30bfd0a54f9
+    headers:
+      Host: multipanel-production-c923.up.railway.app
+- name: SubFree-TR-38
+  type: vless
+  server: homestead-walloping.sports-streams.org
+  port: 443
+  uuid: 81d81baa-1450-4f1a-a152-82da8a2584ec
+  sni: blog.worldoftanks.eu
+- name: SubFree-TR-39
+  type: vless
+  server: laptop.samesung.tr
+  port: 27930
+  uuid: 3f2a9ca3-38d8-4c1f-b21d-8ea7ed17258d
+  sni: www.zavqeron.ir
+- name: SubFree-SG-48
+  type: vless
+  server: multipanel-production-f5dd.up.railway.app
+  port: 443
+  uuid: 95f226a4-0301-6bd2-867f-89df7b7f5c87
+  tls: true
+  sni: multipanel-production-f5dd.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/95f226a4-0301-6bd2-867f-89df7b7f5c87
+    headers:
+      Host: multipanel-production-f5dd.up.railway.app
+- name: SubFree-TR-40
+  type: vless
+  server: 6bf329t.nl22.h1clayd.shop
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  sni: 6bf329t.nl22.h1clayd.shop
+- name: SubFree-TR-41
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 53d61777-cdad-4cb0-be03-71b4596f31ad
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: SubFree-SG-49
+  type: vless
+  server: multipanel-production-f5dd.up.railway.app
+  port: 443
+  uuid: 992bff49-5354-0b5c-7138-a47b045a1477
+  tls: true
+  sni: multipanel-production-f5dd.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/992bff49-5354-0b5c-7138-a47b045a1477
+    headers:
+      Host: multipanel-production-f5dd.up.railway.app
+- name: SubFree-SG-50
   type: vless
   server: m1-production-5dc30675.up.railway.app
   port: 443
@@ -3163,3 +3425,73 @@ proxies:
     path: /cdn/bd5efd78-8450-4dbc-a69f-7b990861541a?ed=2560
     headers:
       Host: m1-production-5dc30675.up.railway.app
+- name: SubFree-HK-22
+  type: vless
+  server: 156.226.168.221
+  port: 35193
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  sni: www.apple.com
+- name: SubFree-TR-42
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 3ad87db3-043f-41dd-9a9f-c5550448ff55
+- name: SubFree-JP-36
+  type: vless
+  server: ga1data.xyy123.bid
+  port: 443
+  uuid: 81f686e2-0700-4e7d-b3aa-2f7fc544bcc3
+  sni: www.amzn.com
+- name: SubFree-TR-43
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 20d26087-b3db-4c49-0452-1c521bf5854b
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: SubFree-TR-44
+  type: vless
+  server: opdhly.salamatradio.net
+  port: 443
+  uuid: 6e147eaa-1e20-4c82-9f45-1eb7c0a596ad
+  sni: addons.mozilla.org
+- name: SubFree-TR-45
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 670d2c48-bf8d-4250-7034-4885a2588f4a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: SubFree-TR-46
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 671e3a0a-1300-4915-578a-83fb96fb50ea
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: SubFree-KR-20
+  type: vless
+  server: krd.80782636.xyz
+  port: 443
+  uuid: db906786-8c49-4b17-9182-cea680ef954d
+- name: SubFree-KR-21
+  type: vless
+  server: krd.80782636.xyz
+  port: 443
+  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  tls: true
+  sni: krd.80782636.xyz
+  network: ws
+  ws-opts:
+    path: /kw7x2mq9
+    headers:
+      Host: krd.80782636.xyz
